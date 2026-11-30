@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
-  "serialNumber": "urn:uuid:99f016ff-23b0-40b4-9b5d-b4fa8ce8d2ae",
+  "serialNumber": "urn:uuid:752a8e99-46ae-47e0-9210-5d7cd3353bc9",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-11-25T16:37:57Z",
+    "timestamp": "2026-11-30T16:54:20Z",
     "tools": {
       "components": [
         {
@@ -253,10 +253,10 @@
       },
       "ratings": [
         {
-          "score": 35.625,
+          "score": 41.25,
           "severity": "high",
           "method": "OWASP",
-          "vector": "SL:9/M:4/O:0/S:9/ED:9/EE:9/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3"
+          "vector": "SL:9/M:4/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3"
         }
       ],
       "affects": [
@@ -286,10 +286,10 @@
       },
       "ratings": [
         {
-          "score": 34.4375,
+          "score": 34.53125,
           "severity": "high",
           "method": "OWASP",
-          "vector": "SL:9/M:9/O:0/S:9/ED:9/EE:5/A:9/ID:8/LC:7/LI:7/LAV:7/LAC:9/FD:7/RD:5/NC:2/PV:5"
+          "vector": "SL:9/M:9/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:7/LI:7/LAV:7/LAC:9/FD:7/RD:5/NC:2/PV:3"
         }
       ],
       "affects": [
@@ -319,10 +319,10 @@
       },
       "ratings": [
         {
-          "score": 40.6875,
+          "score": 32.9375,
           "severity": "high",
           "method": "OWASP",
-          "vector": "SL:9/M:9/O:0/S:9/ED:9/EE:9/A:9/ID:8/LC:7/LI:7/LAV:7/LAC:7/FD:7/RD:5/NC:2/PV:7"
+          "vector": "SL:9/M:9/O:0/S:9/ED:9/EE:9/A:9/ID:8/LC:7/LI:7/LAV:7/LAC:7/FD:7/RD:5/NC:2/PV:3"
         }
       ],
       "affects": [
@@ -352,10 +352,10 @@
       },
       "ratings": [
         {
-          "score": 37.375,
-          "severity": "high",
+          "score": 31.625,
+          "severity": "medium",
           "method": "OWASP",
-          "vector": "SL:9/M:1/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:6/LI:1/LAV:1/LAC:9/FD:7/RD:5/NC:7/PV:7"
+          "vector": "SL:9/M:1/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:6/LI:1/LAV:1/LAC:9/FD:7/RD:5/NC:7/PV:3"
         }
       ],
       "affects": [
@@ -418,10 +418,10 @@
       },
       "ratings": [
         {
-          "score": 30.8125,
+          "score": 28.6875,
           "severity": "high",
           "method": "OWASP",
-          "vector": "SL:9/M:1/O:4/S:9/ED:9/EE:9/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:2/PV:3"
+          "vector": "SL:9/M:1/O:0/S:9/ED:9/EE:9/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:2/PV:3"
         }
       ],
       "affects": [
@@ -451,10 +451,10 @@
       },
       "ratings": [
         {
-          "score": 33,
-          "severity": "high",
+          "score": 39,
+          "severity": "critical",
           "method": "OWASP",
-          "vector": "SL:9/M:1/O:0/S:9/ED:9/EE:3/A:9/ID:8/LC:6/LI:1/LAV:1/LAC:7/FD:7/RD:5/NC:7/PV:3"
+          "vector": "SL:9/M:1/O:0/S:9/ED:9/EE:3/A:9/ID:8/LC:6/LI:1/LAV:1/LAC:7/FD:7/RD:5/NC:7/PV:7"
         }
       ],
       "affects": [
