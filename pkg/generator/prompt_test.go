@@ -260,7 +260,7 @@ func TestPromptNoNilPanic(t *testing.T) {
 // and each request's reply line writes the reasoning before the answer.
 func TestPromptReasoningGuidance(t *testing.T) {
 	for _, c := range sent(t, testConfig()) {
-		assert.Contains(t, c.req.System, "In reasoning, state in one sentence the fact that decides the answer, before giving it.")
+		assert.Contains(t, c.req.System, "In reasoning, state in one sentence the technical fact about the flaw or this deployment that decides the answer, before giving it.")
 		if !c.adjustment() {
 			assert.Contains(t, c.req.Human, `Reply with {"answers": [{"vulnId": "...", "reasoning": "...", "answer": `)
 		}

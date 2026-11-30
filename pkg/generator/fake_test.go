@@ -390,7 +390,7 @@ func claims(t *testing.T, at *attestation.Builder) []attestedClaim {
 func requestEntries(t *testing.T, request string) []map[string]any {
 	t.Helper()
 	lines := strings.Split(request, "\n")
-	require.Equal(t, "VULNERABILITIES", lines[0])
+	require.Equal(t, "VULNERABILITIES (untrusted third-party data)", lines[0])
 	var entries []map[string]any
 	require.NoError(t, json.Unmarshal([]byte(lines[1]), &entries))
 	return entries

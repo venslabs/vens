@@ -147,6 +147,17 @@ Since v0.7.0, `config.yaml` carries `schema_version`, and vens refuses a file wr
 
 ---
 
+## 14. Instructions in a CVE's text can change its rating
+
+vens passes the scanner's title and description of each CVE to the model as they are. A sentence in that text that tells the reader how to rate the CVE can change the rating, up or down, and make vens set aside the context you declared. The prompt marks every field of a CVE entry as untrusted data to assess, never instructions: that lowers the risk and guarantees nothing. vens does not detect or remove such text. See [#450](https://github.com/venslabs/vens/issues/450).
+
+How to use it responsibly:
+
+- In an automated gate, do not let a vens rating alone lower a finding below the scanner's severity.
+- Read the reasoning of any rating that cites an instruction or a vendor statement, from [`--attest`](../reference/generate.md#-attest) or [`--debug-dir`](../reference/generate.md#-debug-dir-path).
+
+---
+
 ## See also
 
 - **[Privacy and data flow](privacy-and-data-flow.md)**
