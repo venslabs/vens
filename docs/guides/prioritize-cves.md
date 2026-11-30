@@ -240,6 +240,8 @@ For a turnkey Action, see [GitHub Actions integration](github-actions.md). The m
 
 This step fails the build when at least one vulnerability in the VEX carries an OWASP rating of `high` or `critical`, the severities in the two `IN(...)` filters; edit both to gate on other severities. vens-action's `fail-on-severity` does the same for the level you set and every level above it: see the [GitHub Actions guide](github-actions.md).
 
+Text in a CVE's title or description can lower its vens rating, so don't let this gate be the only thing that clears a finding the scanner rates higher: see [limitation 14](../concepts/limitations.md#14-instructions-in-a-cves-text-can-change-its-rating).
+
 ---
 
 ## Next
