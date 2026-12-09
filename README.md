@@ -13,7 +13,7 @@ The output is a [CycloneDX VEX](https://www.ntia.gov/files/ntia/publications/vex
 Your CI gate fails the build on it, and [Dependency-Track 5.1+](https://venslabs.github.io/vens/guides/dependency-track/) puts it on every matching finding.
 
 <p align="center">
-  <img src="docs/assets/vens-logic.png" alt="vens takes a scanner report and your system context, scores every CVE with an LLM, and emits a CycloneDX VEX plus a CDXA attestation that a CI gate and Dependency-Track consume" width="820">
+  <img src="docs/assets/vens-logic.png" alt="vens takes a scanner report and your system context, asks an LLM closed questions on up to 7 of the 16 OWASP factors for every CVE, sets the other factors and computes the rating itself in Go, and emits a CycloneDX VEX plus a CDXA attestation that a CI gate and Dependency-Track consume" width="820">
 </p>
 
 ## Why vens?
@@ -33,7 +33,7 @@ OWASP Risk Rating reflects your system's exposure, data, records and controls â€
 ```yaml
 - uses: venslabs/vens-action@v0.2.0   # check the marketplace for the latest tag; pin by SHA in production
   with:
-    version: v0.6.0                   # vens binary version
+    version: v0.7.0                   # vens binary version
     config-file: .vens/config.yaml    # see docs/guides/configuration.md to author this file
     input-report: report.json
     sbom-serial-number: ${{ vars.SBOM_SERIAL }}
