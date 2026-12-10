@@ -209,7 +209,7 @@
   color: #fff;
 }
 .vens-duo__cve span { white-space: nowrap; }
-.vens-duo__cvss { color: #f5c06b; }
+.vens-duo__cvss { color: #f8a093; }
 .vens-duo__arrows {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -249,8 +249,8 @@
   border-radius: 0.7rem;
   padding: 1rem 0.75rem;
 }
-.vens-duo__card--low { background: rgba(53, 201, 136, 0.13); border: 1px solid rgba(53, 201, 136, 0.45); }
-.vens-duo__card--high { background: rgba(245, 166, 35, 0.13); border: 1px solid rgba(245, 166, 35, 0.45); }
+.vens-duo__card--medium { background: rgba(245, 166, 35, 0.13); border: 1px solid rgba(245, 166, 35, 0.45); }
+.vens-duo__card--high { background: rgba(239, 90, 74, 0.14); border: 1px solid rgba(239, 90, 74, 0.5); }
 .vens-duo__ctx { font-size: 0.9rem; font-weight: 700; color: #eaf2f4; line-height: 1.3; }
 /* sized to the card, not the viewport: the hero is two columns on desktop and
    one below 60em, so viewport units would overflow the card just above the
@@ -262,8 +262,8 @@
   white-space: nowrap;
   font-variant-numeric: tabular-nums;
 }
-.vens-duo__card--low .vens-duo__rating { color: #7fe0b0; }
-.vens-duo__card--high .vens-duo__rating { color: #f7c27a; }
+.vens-duo__card--medium .vens-duo__rating { color: #f7c27a; }
+.vens-duo__card--high .vens-duo__rating { color: #f8a093; }
 .vens-duo__cap { font-size: 0.78rem; line-height: 1.5; color: #a9c6ce; margin: 1rem 0 0; }
 .vens-duo__cap a { color: #7fc4d6; font-weight: 600; text-decoration: underline; }
 .vens-duo__cap a:hover { color: #9ad4e2; }
