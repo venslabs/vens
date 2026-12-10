@@ -19,7 +19,7 @@ The same CVE in two systems:
 
 | System | CVSS base | vens (OWASP) |
 |---|---|---|
-| Internal dashboard | 7.5 HIGH | **low** · 14.1 |
+| Internal dashboard | 7.5 HIGH | **medium** · 19.2 |
 | Public checkout, GDPR | 7.5 HIGH | **high** · 32.9 |
 
 *Illustration, not a recorded run: one CVE, two `config.yaml` files. Both ratings are [worked out on the CVSS vs OWASP page](https://venslabs.github.io/vens/concepts/cvss-vs-owasp/#a-concrete-example).*
