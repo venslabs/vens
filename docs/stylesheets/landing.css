@@ -77,7 +77,6 @@
   color: #7fc4d6;
   margin: 0 0 1rem;
 }
-.vens-eyebrow--dark { color: var(--vens-accent-ink); }
 
 .vens-h2 {
   font-size: clamp(1.5rem, 3vw, 2.1rem);
@@ -97,6 +96,8 @@
 .md-button.vens-btn {
   border: 0;
   border-radius: 0.5rem;
+  /* outside .md-typeset, Material leaves buttons at 0.5rem (10px) */
+  font-size: 0.75rem;
   font-weight: 700;
   padding: 0.62em 1.3em;
   transition: background-color 0.15s, color 0.15s, transform 0.05s;
@@ -145,7 +146,7 @@
   margin: 0 auto;
   padding: 4.5rem 1.5rem 4rem;
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
   gap: 3rem;
   align-items: center;
 }
@@ -186,60 +187,112 @@
   overflow-wrap: anywhere;
 }
 
-/* ---------- badges ---------- */
-.vens-badge {
-  display: inline-block;
-  padding: 0.2em 0.55em;
-  border-radius: 0.35rem;
-  font-size: 0.76em;
+/* ---------- hero visual: one CVE, two contexts ----------
+   It sits on the hero's dark ground, which is the same in both schemes. */
+.vens-duo {
+  margin: 0;
+  background: rgba(255, 255, 255, 0.055);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 0.9rem;
+  padding: 1.4rem 1.5rem 1.2rem;
+  box-shadow: 0 24px 60px -30px rgba(0, 0, 0, 0.6);
+}
+.vens-duo__cve {
+  background: #071c23;
+  border: 1px solid rgba(127, 196, 214, 0.3);
+  border-radius: 0.55rem;
+  padding: 0.75rem 1rem;
+  text-align: center;
+  font-family: var(--md-code-font-family, monospace);
+  font-size: 0.92rem;
   font-weight: 700;
+  color: #fff;
+}
+.vens-duo__cve span { white-space: nowrap; }
+.vens-duo__cvss { color: #f5c06b; }
+.vens-duo__arrows {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.9rem;
+  padding: 0.7rem 0 1.65rem;
+}
+/* a block arrow: the label is the shaft, the ::after border triangle the head */
+.vens-duo__arrow {
+  position: relative;
+  justify-self: center;
+  background: #7fc4d6;
+  color: #0b2a33;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  padding: 0.3rem 0.7rem 0.2rem;
+  border-radius: 0.2rem 0.2rem 0 0;
+}
+.vens-duo__arrow::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border-left: 2.1rem solid transparent;
+  border-right: 2.1rem solid transparent;
+  border-top: 1rem solid #7fc4d6;
+}
+.vens-duo__cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.9rem; }
+.vens-duo__card {
+  container-type: inline-size;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+  text-align: center;
+  border-radius: 0.7rem;
+  padding: 1rem 0.75rem;
+}
+.vens-duo__card--low { background: rgba(53, 201, 136, 0.13); border: 1px solid rgba(53, 201, 136, 0.45); }
+.vens-duo__card--high { background: rgba(245, 166, 35, 0.13); border: 1px solid rgba(245, 166, 35, 0.45); }
+.vens-duo__ctx { font-size: 0.9rem; font-weight: 700; color: #eaf2f4; line-height: 1.3; }
+/* sized to the card, not the viewport: the hero is two columns on desktop and
+   one below 60em, so viewport units would overflow the card just above the
+   breakpoint and on small phones */
+.vens-duo__rating {
+  font-size: 1.2rem;
+  font-size: clamp(0.75rem, 15cqi, 1.5rem);
+  font-weight: 800;
   white-space: nowrap;
   font-variant-numeric: tabular-nums;
 }
-/* ---------- how it works ---------- */
-.vens-steps {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 1.5rem;
+.vens-duo__card--low .vens-duo__rating { color: #7fe0b0; }
+.vens-duo__card--high .vens-duo__rating { color: #f7c27a; }
+.vens-duo__cap { font-size: 0.78rem; line-height: 1.5; color: #a9c6ce; margin: 1rem 0 0; }
+.vens-duo__cap a { color: #7fc4d6; font-weight: 600; text-decoration: underline; }
+.vens-duo__cap a:hover { color: #9ad4e2; }
+.vens-duo__cap code {
+  font-family: var(--md-code-font-family, monospace);
+  font-size: 0.92em;
+  background: rgba(255, 255, 255, 0.08);
+  color: #eaf2f4;
+  padding: 0.05em 0.35em;
+  border-radius: 0.25rem;
 }
-.vens-step__n {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 2rem;
-  height: 2rem;
-  border-radius: 50%;
-  background: var(--vens-accent-soft);
-  color: var(--vens-accent-ink);
-  font-weight: 800;
-  font-size: 0.9rem;
-  margin-bottom: 0.85rem;
-}
-.vens-step__t { font-size: 1.02rem; font-weight: 700; margin: 0 0 0.35rem; color: var(--vens-ink); }
-.vens-step__d { font-size: 0.9rem; line-height: 1.55; color: var(--vens-muted); margin: 0; }
 
-/* ---------- before / after ---------- */
-.vens-ba { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; }
-.vens-ba__card {
-  background: var(--vens-card);
+/* ---------- how it works ---------- */
+.vens-wrap--center .vens-h2 { text-align: center; max-width: none; }
+.vens-logic { margin: 0 auto; max-width: 58rem; text-align: center; }
+/* a white frame around the diagram, the same white as its PNG, so it keeps a
+   light ground in the slate scheme */
+.vens-logic img {
+  display: block;
+  width: 100%;
+  height: auto;
+  box-sizing: border-box;
+  background: #fff;
   border: 1px solid var(--vens-border);
   border-radius: 0.75rem;
-  padding: 1.4rem;
+  padding: clamp(0.6rem, 2.5vw, 1.6rem);
 }
-.vens-ba__flip { display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; margin-bottom: 0.85rem; }
-.vens-ba__arrow { color: var(--vens-accent); font-weight: 700; font-size: 1.25rem; }
-.vens-ba__d { font-size: 0.9rem; line-height: 1.55; color: var(--vens-muted); margin: 0; }
-.vens-ba .vens-badge { font-size: 0.92rem; padding: 0.28em 0.6em; }
-.vens-ba .vens-badge--from { background: rgba(127, 140, 148, 0.15); color: var(--vens-muted); }
-.vens-ba .vens-badge--low { background: rgba(46, 157, 92, 0.14); color: #1e6b3e; }
-.vens-ba .vens-badge--high { background: rgba(192, 125, 31, 0.14); color: #8a5a14; }
-[data-md-color-scheme="slate"] .vens-ba .vens-badge--low { color: #8fd3a6; }
-[data-md-color-scheme="slate"] .vens-ba .vens-badge--high { color: #f0b072; }
-.vens-note { font-size: 0.82rem; color: var(--vens-muted); margin-top: 1.75rem; }
-.vens-note a, .vens-card__d a, .vens-who__links a { color: var(--vens-accent-ink); font-weight: 600; }
+.vens-logic figcaption { font-size: 0.88rem; color: var(--vens-muted); margin-top: 0.9rem; }
+.vens-nots a { color: var(--vens-accent-ink); font-weight: 600; }
 
 /* ---------- feature cards ---------- */
 .vens-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(15rem, 100%), 1fr)); gap: 1.25rem; }
@@ -254,7 +307,6 @@
 .vens-card__d { font-size: 0.9rem; line-height: 1.55; color: var(--vens-muted); margin: 0; }
 
 /* ---------- quickstart code ---------- */
-.vens-wrap--narrow .vens-eyebrow--dark,
 .vens-wrap--narrow .vens-h2 { text-align: center; }
 .vens-wrap--narrow .vens-h2 { max-width: none; }
 .vens-code {
@@ -273,37 +325,28 @@
 .vens-code .k { color: #7fc4d6; }
 .vens-cta-inline { text-align: center; margin: 0; }
 
-/* ---------- who / honest ---------- */
-.vens-who { display: grid; grid-template-columns: 1.3fr 1fr; gap: 2.5rem; align-items: start; }
-.vens-who__list { margin: 0; padding-left: 1.1rem; }
-.vens-who__list li { font-size: 1.05rem; margin-bottom: 0.85rem; color: var(--vens-muted); line-height: 1.6; }
-.vens-who__list strong { color: var(--vens-ink); }
-.vens-who__aside {
-  background: var(--vens-band);
-  border: 1px solid var(--vens-border);
-  border-radius: 0.75rem;
-  padding: 1.3rem;
-}
-.vens-who__aside p { margin: 0 0 0.8rem; font-size: 0.95rem; line-height: 1.55; color: var(--vens-muted); }
-.vens-who__aside p:last-child { margin-bottom: 0; }
-.vens-who__aside strong { color: var(--vens-ink); }
-.vens-who__links { font-size: 0.85rem; }
-
-/* ---------- documentation hub ---------- */
-.vens-docs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(15rem, 100%), 1fr)); gap: 0.9rem; }
-.vens-doc {
-  display: block;
+/* ---------- what vens does not do ---------- */
+.vens-nots { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.7rem; }
+.vens-nots li {
+  position: relative;
+  margin: 0;
+  padding: 0.85rem 1.1rem 0.85rem 2.6rem;
   background: var(--vens-card);
   border: 1px solid var(--vens-border);
   border-radius: 0.6rem;
-  padding: 1rem 1.15rem;
-  text-decoration: none;
-  transition: border-color 0.15s ease, transform 0.15s ease;
+  font-size: 0.98rem;
+  line-height: 1.5;
+  color: var(--vens-ink);
 }
-.vens-doc:hover { border-color: var(--vens-accent); transform: translateY(-2px); }
-.vens-doc__t { display: block; font-weight: 700; color: var(--vens-ink); font-size: 0.95rem; margin-bottom: 0.2rem; }
-.vens-doc__t::after { content: " \2192"; color: var(--vens-accent); }
-.vens-doc__d { display: block; font-size: 0.82rem; color: var(--vens-muted); line-height: 1.45; }
+.vens-nots li::before {
+  content: "\2715";
+  position: absolute;
+  left: 1.05rem;
+  top: 0.85rem;
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: var(--vens-accent-ink);
+}
 
 /* ---------- final CTA ---------- */
 .vens-cta {
@@ -329,14 +372,16 @@
 
 /* ---------- responsive ---------- */
 @media (max-width: 60em) {
-  .vens-hero__inner { grid-template-columns: 1fr; gap: 2.25rem; padding: 3rem 1.25rem; }
-  .vens-steps { grid-template-columns: repeat(2, 1fr); }
-  .vens-ba { grid-template-columns: 1fr; }
-  .vens-who { grid-template-columns: 1fr; gap: 1.5rem; }
+  .vens-hero__inner { grid-template-columns: minmax(0, 1fr); gap: 2.25rem; padding: 3rem 1.25rem; }
+  .vens-duo { max-width: 34rem; }
 }
 @media (max-width: 36em) {
-  .vens-steps { grid-template-columns: 1fr; }
   .vens-section { padding: 3rem 0; }
+  .vens-duo { padding: 1.1rem 1rem 1rem; }
+  .vens-duo__cve { font-size: 0.82rem; padding: 0.65rem 0.75rem; }
+  .vens-duo__cards, .vens-duo__arrows { gap: 0.6rem; }
+  .vens-duo__card { padding: 0.85rem 0.5rem; }
+  .vens-duo__ctx { font-size: 0.82rem; }
 }
 
 /* ============================================================
@@ -344,9 +389,8 @@
    ============================================================ */
 
 /* inline commands read as commands, not prose */
-.vens-step__d code,
 .vens-card__d code,
-.vens-note code {
+.vens-nots code {
   font-family: var(--md-code-font-family, monospace);
   font-size: 0.86em;
   background: var(--vens-accent-soft);
@@ -357,30 +401,11 @@
 }
 
 /* hover life on cards */
-.vens-card,
-.vens-ba__card { transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease; }
-.vens-card:hover,
-.vens-ba__card:hover {
+.vens-card { transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease; }
+.vens-card:hover {
   transform: translateY(-3px);
   border-color: var(--vens-accent);
   box-shadow: 0 14px 32px -20px rgba(0, 0, 0, 0.4);
-}
-
-/* step pipeline: a big chevron arrowhead centered between steps on desktop */
-@media (min-width: 60.0625em) {
-  .vens-step { position: relative; }
-  .vens-step:not(:last-child)::after {
-    content: "";
-    position: absolute;
-    top: 1rem;
-    left: calc(50% + 20px);
-    width: 15px;
-    height: 15px;
-    margin-top: -8px;
-    border-top: 3px solid var(--vens-accent);
-    border-right: 3px solid var(--vens-accent);
-    transform: rotate(45deg);
-  }
 }
 
 /* motion: hero glow drift + scroll reveal (opt-in, JS-guarded) */

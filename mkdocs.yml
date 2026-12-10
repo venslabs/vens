@@ -65,6 +65,9 @@ plugins:
       enable_creation_date: true
       fallback_to_build_date: true
 
+validation:
+  anchors: warn
+
 exclude_docs: |
   TRIVY_PLUGIN.md
   testing.md
