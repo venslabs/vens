@@ -1,120 +1,21 @@
 # Vens vs. alternatives
 
-**Who this is for:** anyone evaluating Vens against the wider VEX and vulnerability-management ecosystem, and wondering *where Vens fits*.
-**By the end of this page:** you know what Vens does differently, what it does not replace, and which tools it chains with.
+**Who this is for:** anyone comparing vens with the tools around it.
 
-This page is deliberately honest about overlap. Vens is not trying to replace the whole ecosystem — it solves one specific pain point.
+vens does one job: given a Trivy or Grype report, it rates each CVE with OWASP Risk Rating in the context you declare in `config.yaml`. It is not a scanner, checks no reachability, suppresses nothing and keeps no history. The table shows where other tools sit and how they chain with vens.
 
----
+| Tool | What it does | What you get | With vens |
+|---|---|---|---|
+| **Trivy, Grype, Syft**, commercial scanners | find the CVEs in an image, a filesystem or an SBOM | findings with a generic severity | upstream: vens reads their report, and has no CVE database, package detection or SBOM generation of its own |
+| **[vexctl](https://github.com/openvex/vexctl)** | a person writes and signs OpenVEX statements, such as `not_affected` with a justification | statuses a named person stands behind | rank with vens, then write vexctl statements for the few CVEs you decide to suppress; vens publishes no status |
+| **[vexllm](https://github.com/AkihiroSuda/vexllm)** (archived) | an LLM marked CVEs `not_affected` in OpenVEX | an answer to "should I hide this CVE?" | vens answers "how urgent is it compared to the others?" and hides nothing; vexllm is no longer maintained |
+| **[SSVC](https://certcc.github.io/SSVC/)** | a fixed decision table over a few answers on exposure and mission impact, no model | Defer, Scheduled, Out-of-Cycle or Immediate | a transparent, table-driven category; vens gives a severity and a score per CVE instead |
+| **[CVE_Prioritizer](https://github.com/TURROKS/CVE_Prioritizer)** | combines CVSS, EPSS and CISA KEV, with no deployment context | buckets from Priority 1+ to Priority 4 | a generic baseline; vens adds the context that triple cannot see |
+| **[Dependency-Track](https://dependencytrack.org/)**, DefectDojo, OpenCVE, Faraday, ASPM platforms | track findings over time, with policy and dashboards | history and reports | downstream: Dependency-Track 5.1+ imports vens's VEX and keeps the vector and score on each matching finding ([guide](../guides/dependency-track.md)) |
+| **Trivy and Grype `--vex`** | hide the findings a VEX marks not affected or fixed | a filtered scan | not a way to read vens's ratings: see [Who consumes a VEX file?](what-is-vex.md#who-consumes-a-vex-file) |
+| **Semgrep, Snyk Reachability, Endor Labs, Socket** | analyze your code to tell whether a vulnerable path is reached | reachability verdicts | a stronger signal than vens's, since they inspect your code; vens does not read their conclusions, and pasted into `notes` they reach only the model's other answers |
 
-## The pain point Vens solves
-
-Given a Trivy or Grype report, **rank its CVEs by an OWASP risk rating computed in your system's context**. That's it. Every other capability on this page is adjacent, upstream, or downstream of that one job.
-
----
-
-## Scanners (upstream of Vens)
-
-**Trivy**, **Grype**, **Syft**, commercial scanners — these detect CVEs in a container image, filesystem, or SBOM. They produce the input Vens consumes.
-
-Vens is **not** a scanner. It has no CVE database, no package detection, no SBOM generation. You always need a scanner in front of it.
-
----
-
-## Static / hand-written VEX tooling
-
-**[vexctl](https://github.com/openvex/vexctl)** — writes OpenVEX documents by hand. You assert `CVE-X is not_affected` with a justification you authored yourself. vexctl validates the document and signs it.
-
-- **Use vexctl when:** you have a small, known set of CVEs and a human security engineer ready to assert status per CVE. The decisions are authored by people and auditable by name.
-- **Use Vens when:** you have hundreds of CVEs per scan, no one has time to write one VEX entry per finding, and you want "prioritize by contextual risk" rather than "assert binary not_affected/affected".
-
-Vens publishes no status: no `not_affected`, from a config entry, an upstream VEX, a note or an answer. The two are not mutually exclusive: you can use Vens to rank, triage the top N, and then hand-write vexctl assertions for the handful you decide to formally suppress.
-
----
-
-## LLM-based triage tooling
-
-**[vexllm](https://github.com/AkihiroSuda/vexllm)** (now archived) — an LLM-based tool that marked CVEs as `not_affected` in OpenVEX format.
-
-- vexllm outputs a binary **affected / not_affected** per CVE — yes/no suppression.
-- Vens outputs an **OWASP Risk Rating** per CVE: the 16 factor levels, the severity from OWASP's likelihood × impact matrix, and a score on a 0–81 scale to rank CVEs within a severity, and no status.
-
-They answer different questions. vexllm answers "should I hide this CVE?"; Vens answers "how urgent is it compared to the others?". vexllm is now archived and unmaintained: for anything you set up today Vens is the maintained path, and if you need a prioritized patch queue and CI gating by contextual risk it is also the closer fit.
-
----
-
-## SSVC and other non-LLM prioritizers
-
-**[SSVC](https://certcc.github.io/SSVC/)** (Stakeholder-Specific Vulnerability Categorization) is a methodology that maps a short set of questions about exposure and mission impact onto a fixed decision table. It is free, needs no model, and — once the decision table is defined — can be entirely automated ([CERT/CC docs](https://certcc.github.io/SSVC/topics/ssvc-human-scale-bottleneck/)). Exposure and mission answers are gathered once and reused, the same way Vens reuses a context file.
-
-The real difference is the output shape:
-
-- **SSVC lands on Defer / Scheduled / Out-of-Cycle / Immediate** off that fixed table.
-- **Vens emits a continuous contextual score** from a `config.yaml` written once and reused across a whole scanner run.
-
-Use SSVC when you want a transparent, table-driven decision category. Use Vens when you need a scored ranking across hundreds of CVEs.
-
-**[CVE_Prioritizer](https://github.com/TURROKS/CVE_Prioritizer)** combines CVSS, EPSS and CISA KEV into priority buckets (`Priority 1+` through `Priority 4`) with no deployment context required. That is a strong generic signal and a useful baseline; Vens sits beside it when you also have system-specific context the CVSS/EPSS/KEV triple cannot see.
-
----
-
-## Vulnerability management platforms
-
-**[Dependency-Track](https://dependencytrack.org/)** — an SBOM/vulnerability platform. It ingests SBOMs, tracks CVEs over time, can ingest VEX documents (including the CycloneDX VEX files Vens produces), and provides dashboards and policy.
-
-- **Dependency-Track is downstream of Vens**, not a replacement. Push the VEX generated by `vens generate` into Dependency-Track to get persistent history and dashboards on top of Vens' contextual scores.
-
-**OpenCVE, DefectDojo, Faraday, commercial ASPM platforms** — similar story. They organize findings over time; Vens scores them contextually in a single run. These products do not replace each other.
-
----
-
-## Scanner-native `--vex` support
-
-Trivy and Grype both accept `--vex <file>` on the command line. They use it to apply `not_affected` states from an OpenVEX document onto the scanner output.
-
-- **This is complementary to Vens**, not an alternative. It is also not the way to read Vens' output back: Vens emits a CycloneDX VEX with OWASP ratings and no `analysis` state, so `--vex` has nothing to apply. Use `vens enrich` on the Trivy JSON, or Dependency-Track 5.1+. See [Prioritize a CVE backlog → Step 5](../guides/prioritize-cves.md#step-5-feed-the-scores-back-to-your-tools).
-
----
-
-## Deep reachability analysis
-
-**Semgrep**, **Snyk Reachability**, **Endor Labs**, **Socket**, and similar products determine whether vulnerable code paths are actually reached at runtime. That is a **much stronger** signal than what Vens offers — they inspect your source code; Vens reasons from CVE metadata and your text-described context.
-
-- **Use reachability tools when:** you can afford them, you can run them on your codebase, and you need authoritative answers about whether a CVE is exploitable in *this* build.
-- **Use Vens when:** reachability analysis is out of reach (budget, closed source, polyglot stack, or early evaluation) and you still want a context-aware prioritization, different from raw CVSS.
-
-Vens does not handle reachability: no question asks it, and it publishes no status from a reachability scan's conclusions. Pasted into `config.yaml` `notes`, they reach only the model's other answers, nothing makes the model treat them as ground truth, and the likelihood never falls below MEDIUM (see [Limitations](limitations.md)).
-
----
-
-## So where does Vens sit?
-
-```
-     ┌──── Reachability analysis (Semgrep, Snyk, …)
-     │     "Is this code actually executed?"
-     │
-     │     ┌── Vens
-Scanner ───┤   "How does this CVE rate in my context?"
-(Trivy,    │
-Grype,     │     ┌── vexllm
-…)         │     │  "Should I hide this CVE?"
-     │     │     └── vexctl
-     │     │         "Assert status per CVE, by a human, signed"
-     │     │
-     │     ├── SSVC
-     │     │   "Defer/Scheduled/Out-of-Cycle/Immediate from a fixed table"
-     │     │
-     │     ├── CVE_Prioritizer
-     │     │   "Bucket by CVSS + EPSS + KEV, no context file"
-     │     │
-     │     └── Dependency-Track, OpenCVE, DefectDojo, …
-     │         "Track CVEs over time, run policy, aggregate reports"
-     │
-     └── CVSS, EPSS
-         "What's the generic severity / exploit probability?"
-```
-
-Vens is the arrow that turns *one* scanner run into a ranked, contextual priority list — nothing more, nothing less.
+Use vens when reachability analysis is out of reach (budget, closed source, a polyglot stack, an early evaluation) and you still want a ranking that uses your context, not CVSS alone. What it does not guarantee is in [Limitations](limitations.md).
 
 ---
 
@@ -122,4 +23,4 @@ Vens is the arrow that turns *one* scanner run into a ranked, contextual priorit
 
 - **[What is a VEX file?](what-is-vex.md)**
 - **[CVSS vs OWASP contextual](cvss-vs-owasp.md)**
-- **[Limitations](limitations.md)** — what Vens deliberately does not guarantee
+- **[Limitations](limitations.md)**
