@@ -74,12 +74,12 @@ exclude_docs: |
 nav:
   - Home: index.md
   - Getting Started:
-      - GitHub Actions: guides/github-actions.md
+      - Quickstart: getting-started/quickstart.md
       - Installation: getting-started/installation.md
-      - Quickstart (5 min): getting-started/quickstart.md
   - Guides:
       - Prioritize a CVE backlog: guides/prioritize-cves.md
       - Describe your context: guides/configuration.md
+      - GitHub Actions: guides/github-actions.md
       - Send the scores to Dependency-Track: guides/dependency-track.md
   - Concepts:
       - What is a VEX file?: concepts/what-is-vex.md
@@ -95,4 +95,4 @@ nav:
       - vens init: reference/init.md
       - vens generate: reference/generate.md
       - vens enrich: reference/enrich.md
-  - Troubleshooting: troubleshooting.md
+      - Troubleshooting: troubleshooting.md

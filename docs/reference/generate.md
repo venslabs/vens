@@ -49,6 +49,9 @@ Generating an ad-hoc UUID on Linux/macOS:
 SBOM_UUID="urn:uuid:$(uuidgen | tr '[:upper:]' '[:lower:]')"
 ```
 
+!!! tip "Pin the UUID per service, not per run"
+    A fresh UUID on every run is fine for a try. In CI, or for any service you rescan, pin one UUID per service, as a repository or environment variable, and reuse it. The BOM-Link references then stay the same from scan to scan, so a tool that follows them can tie each VEX to the same service over time.
+
 ---
 
 ## Optional flags
@@ -455,7 +458,7 @@ A run that fails `--strict`'s check before any LLM call (a CVE without a usable 
 | `2` | Invalid CLI usage (bad flags or arguments) |
 
 !!! note
-    `vens generate` does not fail based on CVE severity. To fail a CI pipeline on high contextual risk, filter the output VEX yourself — see [Prioritize a CVE backlog](../guides/prioritize-cves.md#put-it-in-ci).
+    `vens generate` does not fail based on CVE severity. To fail a CI pipeline on high contextual risk, filter the output VEX yourself — see [Without the action](../guides/github-actions.md#without-the-action).
 
 ---
 
