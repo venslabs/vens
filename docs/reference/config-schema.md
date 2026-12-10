@@ -3,7 +3,7 @@
 **Who this is for:** anyone who needs to look up a field quickly.
 **By the end of this page:** you know every field, its valid values, its default, and what it does to the rating.
 
-For a narrative explanation of how to use these fields, see **[Describe your system context](../guides/configuration.md)**. For how the fields and the model's answers become a rating, see **[CVSS vs OWASP contextual](../concepts/cvss-vs-owasp.md#how-vens-rates-a-cve)**.
+For a narrative explanation of how to use these fields, see **[Describe your system context](../guides/configuration.md)**. For how the fields and the model's answers become a rating, see **[How vens rates a CVE](scoring.md)**.
 
 This page describes schema 2, the format vens reads since v0.7.0. A file written for v0.6 or earlier is refused at load: see **[Migrating from vens v0.6](#migrating)**.
 
@@ -46,6 +46,8 @@ context:
 ## `schema_version`
 
 Required since v0.7.0: the integer `2`, written plain. The version of this file's format. A file without it was written for vens v0.6 or earlier, which is schema 1, and is refused (E1); any other value is refused too (E2). See **[Load errors](#load-errors)**.
+
+The version goes up only when a file valid today would change meaning or stop loading; a new optional field whose omission keeps today's behaviour, or a new value in a list, does not raise it. A field no factor reads any more stays in the schema, documented as moving nothing, as `audit_requirement` does, until the version goes up for another reason.
 
 ---
 
@@ -500,10 +502,28 @@ What each schema-1 key does once `schema_version: 2` is added and nothing else:
 
 Declaring the worst case (`traceability: none`, every channel `not_logged`, `data_subjects: millions`) gives the same levels as leaving the field out, without the warning or the counter, and passes the config check of `--strict`. Declaring `data_subjects` also moves every rating from the technical to the business impact.
 
-Expect ratings to change with v0.7.0, whatever the file declares: see **[CVSS vs OWASP contextual](../concepts/cvss-vs-owasp.md#what-changed-in-v070)**.
+Expect ratings to change with v0.7.0, whatever the file declares: see **[What changed in v0.7.0](#what-changed-in-v070)**.
 
 !!! warning "Upgrade every runner first"
     vens v0.6 and earlier ignore unknown keys, so they load a schema-2 file without an error and score it the old way. Upgrade every runner that reads the file, CI included, before you migrate it.
+
+### What changed in v0.7.0
+
+This explains the mechanism; it is not a measurement of accuracy.
+
+| | Up to v0.6 | Since v0.7.0 |
+|---|---|---|
+| What the model returns | four numbers from 0 to 9 per CVE: threat agent, vulnerability, technical impact, business impact | one named answer per question, from a closed list; never a number |
+| Calls | one call per batch of CVEs | one call per question per batch, at most 7 questions per CVE, and one adjustment call per flagged CVE with a field left to ask |
+| The 16 levels in the vector | each of the four numbers repeated over its group's four factors | 4 set by vens, 3 from the CVSS v3 vectors, 2 from `business_criticality` at the CVE's worst technical loss, 4 read from an answer, 3 from an answer combined with a declared field |
+| `business_criticality` | shown to the model | declares the worst Financial damage and Reputation damage an exploit could cost, which vens reads at the CVE's worst technical loss; shown to Motive. `critical` no longer says compliance-required |
+| Impact | the average of the technical and the business impact | the business impact with `data_subjects` declared, the technical impact without |
+| Severity | bands of the score: 0–4 `info`, 5–19 `low`, 20–39 `medium`, 40–59 `high`, 60–81 `critical` | OWASP's matrix of the likelihood and impact levels; never `info` |
+| Score | likelihood × impact | the same product, which no longer sets the severity |
+| Compliance frameworks | the model was told to add 2 for a compliance violation | the Non-compliance question names them and the model judges the violation |
+| `audit_requirement`, `ids`, `siem`, `edr` | shown to the model | move no score; `traceability` and `detection` replace them |
+
+Expect ratings to change, whatever your `config.yaml` declares. Your file also needs `schema_version: 2`: see the steps above.
 
 ---
 
