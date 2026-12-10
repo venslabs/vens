@@ -1,12 +1,11 @@
 # Send the scores to Dependency-Track
 
-**Who this is for:** teams who already run [Dependency-Track](https://dependencytrack.org/) and want the contextual scores where they audit, not only in a file.
-**By the end of this page:** every finding in your project carries the OWASP vector and score Vens computed, with an audit trail showing where it came from.
+This guide puts the vens ratings on the findings of a [Dependency-Track](https://dependencytrack.org/) project.
 
 !!! warning "Two prerequisites"
     **Dependency-Track 5.1.0 or later.** Applying an OWASP rating from a VEX import landed in [5.1.0](https://github.com/DependencyTrack/dependency-track/pull/6210). Earlier versions ingest the file and ignore the ratings.
 
-    **Its Trivy analyzer, enabled.** Both sides then share one vulnerability database, and the CVE sets line up by construction. Dependency-Track has no Grype analyzer, so this is the only supported pairing today.
+    **Its Trivy analyzer, enabled,** so both sides share one vulnerability database and the CVE sets line up. Dependency-Track has no Grype analyzer: this is the only supported pairing.
 
 ![The VEX feeds the CI gate and Dependency-Track: the same CVE rates medium in the internal context and high in the internet-facing one](../assets/vex-consumers.svg)
 
@@ -14,11 +13,9 @@
 
 ## What this does, and what it does not
 
-Vens writes its score into the `ratings` block of the VEX, using the OWASP method. On import, Dependency-Track copies that vector and score onto the matching findings and records the change in their audit trail.
+On import, Dependency-Track copies the OWASP vector and score of the VEX's `ratings` onto the matching findings and logs the change in their audit trail. It matches on the vulnerability id alone and only annotates findings that already exist.
 
-It annotates findings that already exist, it does not create them. Dependency-Track matches on the vulnerability id alone, so the finding has to be there first.
-
-The rating is stored per finding, so the same CVE on the same component can carry a different score in two projects. That is the point: one is internet-facing, the other is not.
+The rating is stored per finding, so the same CVE on the same component can carry a different score in two projects, one internet-facing and one not.
 
 ---
 
@@ -35,13 +32,13 @@ export TRIVY_TOKEN=...                       # you pick it, both sides use it
 
 ## Step 1 — Point Dependency-Track at a Trivy server
 
-Once per instance. Run Trivy in server mode somewhere your instance can reach:
+Once per instance, run Trivy in server mode where your instance can reach it:
 
 ```bash
 trivy server --listen 0.0.0.0:4954 --token "$TRIVY_TOKEN"
 ```
 
-Store the token, then enable the analyzer. From the UI this is under Administration, or over the API:
+Store the token, then enable the analyzer, under Administration in the UI or over the API:
 
 ```bash
 curl -X POST "$DT_URL/api/v2/secrets" \
@@ -54,7 +51,7 @@ curl -X PUT "$DT_URL/api/v2/extension-points/vuln-analyzer/extensions/trivy/conf
 ```
 
 !!! tip
-    `scanOs` is off by default, which limits Dependency-Track to your application dependencies. On a base image most components are OS packages, so leaving it off hides most of the findings.
+    `scanOs` is off by default, which limits Dependency-Track to application dependencies. On a base image, most components are OS packages: leave it off and most findings are hidden.
 
 ## Step 2 — Upload the SBOM
 
@@ -77,11 +74,11 @@ curl -s "$DT_URL/api/v1/finding/project/$PROJECT" \
 ```
 
 !!! tip
-    Create one project version per deployment context. Two versions of the same app, `internal` and `internet-facing`, is what lets you compare the two scores side by side.
+    Create one project version per deployment context, such as `internal` and `internet-facing`, to compare the two scores side by side.
 
 ## Step 3 — Match the same SBOM against the same server
 
-Reuse the file from step 2 rather than reading the image again, and point at the server Dependency-Track just used, not your local database:
+Reuse the SBOM from step 2, and point at the server Dependency-Track used, not your local database:
 
 ```bash
 trivy sbom sbom.cdx.json \
@@ -89,11 +86,11 @@ trivy sbom sbom.cdx.json \
   --format json --output report.json
 ```
 
-The image is analysed once, in step 2. This call only does the matching, against the same database Dependency-Track matched against, which is what keeps the two sides aligned. Use your own database instead and they drift apart as soon as the two runs are separated in time or in version, and part of the VEX then annotates nothing.
+This call only matches, against the database Dependency-Track used. With your own database, the two sides drift apart as soon as the runs differ in time or version, and part of the VEX annotates nothing.
 
 ## Step 4 — Generate the VEX
 
-Use the `config.yaml` that describes *that* context. See [Describe your context](configuration.md).
+Use the `config.yaml` of *that* context ([Describe your context](configuration.md)):
 
 ```bash
 vens generate \
@@ -103,14 +100,14 @@ vens generate \
   vex.cdx.json
 ```
 
-`--sbom-serial-number` is required by Vens so the BOM-Links resolve back to the SBOM. Dependency-Track does not read it: it matches on the vulnerability id.
+vens requires `--sbom-serial-number` for its BOM-Links; Dependency-Track does not read it.
 
 !!! warning "Keep the VEX at CycloneDX 1.6"
-    That is the default. A 1.7 document is rejected as an unrecognized spec version by every released Dependency-Track. See [`--cyclonedx-spec-version`](../reference/generate.md#-cyclonedx-spec-version-1617).
+    That is the default. Every released Dependency-Track rejects a 1.7 document as an unrecognized spec version. See [`--cyclonedx-spec-version`](../reference/generate.md#-cyclonedx-spec-version-1617).
 
 ## Step 5 — Apply the VEX
 
-From the UI: open the project, then **Apply VEX**. From the API:
+In the UI, open the project, then **Apply VEX**. Over the API:
 
 ```bash
 curl -X POST "$DT_URL/api/v1/vex" \
@@ -123,22 +120,22 @@ Importing again overwrites the previous values, so a scheduled run keeps the sco
 
 ## Step 6 — Look at a finding
 
-Open the project, go to **Audit Vulnerabilities**, and select a finding. The audit trail carries the change, commented `CycloneDX VEX`:
+Open the project, then **Audit Vulnerabilities**, and select a finding. Its audit trail holds the change, commented `CycloneDX VEX`:
 
 ```
 OWASP Vector: (None) → SL:5/M:5/O:5/S:5/ED:4/EE:4/A:4/ID:4/LC:5/LI:5/LAV:5/LAC:5/FD:5/RD:5/NC:5/PV:5
 OWASP Score:  (None) → 22.5
 ```
 
-This trail comes from a vens v0.6 run, whose vectors repeat four numbers over the 16 factors. Since v0.7.0 each factor has its own level; see [How vens rates a CVE](../concepts/cvss-vs-owasp.md#how-vens-rates-a-cve).
+This trail comes from a vens v0.6 run, whose vectors repeat four numbers over the 16 factors; since v0.7.0 each factor has its own level ([How vens rates a CVE](../concepts/cvss-vs-owasp.md#how-vens-rates-a-cve)).
 
-Over the API, `GET /api/v1/finding/project/$PROJECT` returns the vector and the score on every finding at once. Dependency-Track keeps one OWASP score per analysis, so the likelihood, technical impact and business impact fields all carry that score; the 16 levels are in the vector.
+Over the API, `GET /api/v1/finding/project/$PROJECT` lists every finding's vector and score. Dependency-Track keeps one OWASP score per analysis: its likelihood, technical impact and business impact fields all hold that score.
 
 ---
 
 ## Known limits
 
-- **Ranking still follows CVSS.** Dependency-Track stores and displays the OWASP score, but severity, the findings list and the dashboards are still driven by CVSS. Two projects with very different contextual scores show the same severity breakdown.
-- **No `vens:*` properties, and no vens severity.** Dependency-Track 5.2.2 ignores `vens:rating-policy`, `vens:impact-basis` and `vens:impact-provenance`. It keeps the imported OWASP vector and score, but not vens's severity: a finding keeps the severity it had. The VEX it exports for the project carries Dependency-Track's own ratings only, such as NVD's CVSS, with no OWASP rating and no `vens:*` property. Keep the vens VEX itself when you need these properties or need to reproduce vens's rating. To keep the fallback CVEs (`missing-cvss-v3-fallback`) in their own list, use **[Get your top 10](prioritize-cves.md#step-4-get-your-top-10)**.
-- **The 16-factor panel is not on the finding.** Dependency-Track's OWASP Risk Rating panel lives on the global vulnerability page and reads that vulnerability's own vector, which a VEX import does not touch.
-- **The scores come from an LLM.** They are a ranking aid, not a verdict. See [Limitations](../concepts/limitations.md), and pass [`--attest`](../reference/generate.md#-attest) to keep the per-CVE reasoning as audit evidence.
+- **Ranking still follows CVSS.** Dependency-Track shows the OWASP score, but severity, the findings list and the dashboards follow CVSS: two projects with very different contextual scores show the same severity breakdown.
+- **No `vens:*` properties, and no vens severity.** Dependency-Track 5.2.2 ignores `vens:rating-policy`, `vens:impact-basis` and `vens:impact-provenance`, and a finding keeps the severity it had. The VEX it exports carries only its own ratings, such as NVD's CVSS. Keep the vens VEX to reproduce a rating, and use **[Get your top 10](prioritize-cves.md#step-4-get-your-top-10)** to keep the fallback CVEs (`missing-cvss-v3-fallback`) in their own list.
+- **The 16-factor panel is not on the finding.** Dependency-Track's OWASP Risk Rating panel is on the global vulnerability page and reads that vulnerability's own vector, which a VEX import does not touch.
+- **The scores come from an LLM.** They are a ranking aid, not a verdict: see [Limitations](../concepts/limitations.md), and pass [`--attest`](../reference/generate.md#-attest) to keep the per-CVE reasoning as audit evidence.
