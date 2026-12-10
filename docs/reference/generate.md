@@ -34,7 +34,7 @@ Path to your [`config.yaml`](config-schema.md) file, in schema 2 (`schema_versio
 
 ### `--sbom-serial-number <urn:uuid:...>`
 
-The `serialNumber` of the CycloneDX SBOM paired with this scan. Vens uses it to build the BOM-Link `urn:cdx:<uuid>/<version>#<bom-ref>` references in the generated VEX so each `affects` entry resolves back to that SBOM. **Required** and **must** start with `urn:uuid:`.
+The `serialNumber` of the CycloneDX SBOM paired with this scan. Vens uses it to build the BOM-Link `urn:cdx:<uuid>/<version>#<bom-ref>` references in the generated VEX so each `affects` entry resolves back to that SBOM. **Required** and **must** start with `urn:uuid:`. Read it from the SBOM with `jq -r .serialNumber sbom.cdx.json`.
 
 ```bash
 vens generate \
