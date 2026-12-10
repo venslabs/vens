@@ -9,12 +9,10 @@
   <section class="vens-hero">
     <div class="vens-hero__inner">
       <div class="vens-hero__content">
-        <p class="vens-eyebrow">Open source · Contextual scoring</p>
-        <h1 class="vens-hero__title">Prioritize vulnerabilities in your system's context, not just by the generic CVSS score.</h1>
+        <p class="vens-eyebrow">Open source · CLI and Trivy plugin</p>
+        <h1 class="vens-hero__title">Rate each CVE for the system it runs in.</h1>
         <p class="vens-hero__lead">
-          Your scanner hands you a long list of CVEs. Vens takes your Trivy or Grype report plus a short
-          description of your system, and rates every CVE with OWASP Risk Rating in that context. You get a
-          CycloneDX VEX with one rating per CVE, to sort by severity, then score, for review.
+          vens re-rates the CVEs Trivy or Grype finds against the system you describe, with OWASP Risk Rating.
         </p>
         <div class="vens-hero__actions">
           <a href="{{ 'getting-started/quickstart/' | url }}" class="md-button vens-btn vens-btn--primary">Get started</a>
@@ -25,105 +23,68 @@
           <code>go install github.com/venslabs/vens/cmd/vens@latest</code>
         </div>
       </div>
+
+      <!-- The two ratings are the worked examples of concepts/cvss-vs-owasp.md
+           ("A concrete example": 19.22 and 32.94). Change them together. -->
+      <figure class="vens-duo">
+        <div class="vens-duo__diagram" role="img" aria-label="Illustration: one CVE with a CVSS score of 7.5, HIGH. vens rates it medium, 19.2, for an internal dashboard, and high, 32.9, for a public checkout under GDPR.">
+          <div class="vens-duo__cve"><span>CVE-XXXX-YYYY</span> · <span class="vens-duo__cvss">CVSS 7.5 HIGH</span></div>
+          <div class="vens-duo__arrows">
+            <span class="vens-duo__arrow">vens</span>
+            <span class="vens-duo__arrow">vens</span>
+          </div>
+          <div class="vens-duo__cards">
+            <div class="vens-duo__card vens-duo__card--medium">
+              <span class="vens-duo__ctx">Internal dashboard</span>
+              <span class="vens-duo__rating">medium · 19.2</span>
+            </div>
+            <div class="vens-duo__card vens-duo__card--high">
+              <span class="vens-duo__ctx">Public checkout, GDPR</span>
+              <span class="vens-duo__rating">high · 32.9</span>
+            </div>
+          </div>
+        </div>
+        <figcaption class="vens-duo__cap">Illustration, not a recorded run: one CVE, two <code>config.yaml</code> files. Both ratings are worked out on the <a href="{{ 'concepts/cvss-vs-owasp/' | url }}#a-concrete-example">CVSS vs OWASP page</a>.</figcaption>
+      </figure>
     </div>
   </section>
 
   <!-- ===================== HOW IT WORKS ===================== -->
   <section class="vens-section">
-    <div class="vens-wrap" data-reveal>
-      <p class="vens-eyebrow vens-eyebrow--dark">How it works</p>
-      <h2 class="vens-h2">From a raw scan to scores you can act on.</h2>
-      <ol class="vens-steps">
-        <li class="vens-step">
-          <span class="vens-step__n">1</span>
-          <h3 class="vens-step__t">Scan</h3>
-          <p class="vens-step__d">Run Trivy or Grype and export the JSON report. Vens is not a scanner, it ranks what your scanner finds.</p>
-        </li>
-        <li class="vens-step">
-          <span class="vens-step__n">2</span>
-          <h3 class="vens-step__t">Describe your system</h3>
-          <p class="vens-step__d">A short <code>config.yaml</code>: exposure, data, what records an attack, compliance, controls.</p>
-        </li>
-        <li class="vens-step">
-          <span class="vens-step__n">3</span>
-          <h3 class="vens-step__t">Score</h3>
-          <p class="vens-step__d"><code>vens generate</code> asks an LLM closed questions about each CVE in your context, then computes its OWASP risk rating.</p>
-        </li>
-        <li class="vens-step">
-          <span class="vens-step__n">4</span>
-          <h3 class="vens-step__t">Act</h3>
-          <p class="vens-step__d">Get a CycloneDX VEX with OWASP ratings. Fold them back into your report with <code>vens enrich</code>, push them to a vulnerability management platform like Dependency-Track, or fail CI on real criticals.</p>
-        </li>
-      </ol>
-    </div>
-  </section>
-
-  <!-- ===================== BEFORE / AFTER ===================== -->
-  <section class="vens-section vens-section--band">
-    <div class="vens-wrap" data-reveal>
-      <p class="vens-eyebrow vens-eyebrow--dark">Context changes the answer</p>
-      <h2 class="vens-h2">The same CVE moves in both directions.</h2>
-      <div class="vens-ba">
-        <div class="vens-ba__card">
-          <div class="vens-ba__flip">
-            <span class="vens-badge vens-badge--from">CVSS 7.5 HIGH</span>
-            <span class="vens-ba__arrow">&rarr;</span>
-            <span class="vens-badge vens-badge--low">OWASP LOW 14.1</span>
-          </div>
-          <p class="vens-ba__d">Denial of service in a library function your internal service never calls. Reaching it takes full access, and the CVSS vectors rule out data loss.</p>
-        </div>
-        <div class="vens-ba__card">
-          <div class="vens-ba__flip">
-            <span class="vens-badge vens-badge--from">CVSS 5.3 MED</span>
-            <span class="vens-ba__arrow">&rarr;</span>
-            <span class="vens-badge vens-badge--high">OWASP CRITICAL 54.4</span>
-          </div>
-          <p class="vens-ba__d">Info leak in a handler that processes thousands of people's PII under GDPR. Higher risk for your system, not lower.</p>
-        </div>
-      </div>
-      <p class="vens-note">Scenarios are illustrative. Actual scores depend on your <code>config.yaml</code> and the model you run. See <a href="{{ 'concepts/cvss-vs-owasp/' | url }}">CVSS vs OWASP contextual</a>.</p>
+    <div class="vens-wrap vens-wrap--center" data-reveal>
+      <h2 class="vens-h2">How it works</h2>
+      <figure class="vens-logic">
+        <img src="{{ 'assets/vens-logic.png' | url }}" width="2400" height="1366" loading="lazy" alt="vens takes a scanner report and your system context, asks an LLM closed questions on up to 7 of the 16 OWASP factors for every CVE, sets the other factors and computes the rating itself in Go, and emits a CycloneDX VEX plus a CDXA attestation that a CI gate and Dependency-Track consume">
+        <figcaption>The LLM answers closed questions; vens sets every OWASP factor and computes the rating in Go.</figcaption>
+      </figure>
     </div>
   </section>
 
   <!-- ===================== FEATURES ===================== -->
-  <section class="vens-section">
+  <section class="vens-section vens-section--band">
     <div class="vens-wrap" data-reveal>
-      <p class="vens-eyebrow vens-eyebrow--dark">What you get</p>
-      <h2 class="vens-h2">Contextual scoring, in a format your pipeline already speaks.</h2>
+      <h2 class="vens-h2">What you get</h2>
       <div class="vens-cards">
         <div class="vens-card">
-          <h3 class="vens-card__t">Context-aware OWASP scoring</h3>
-          <p class="vens-card__d">The 16 OWASP factors, set from your exposure, data, records and controls and the LLM's answers to closed questions; the severity from OWASP's likelihood &times; impact matrix. Not generic CVSS.</p>
+          <h3 class="vens-card__t">CycloneDX VEX</h3>
+          <p class="vens-card__d">One OWASP rating per CVE, for a CI gate and Dependency-Track.</p>
         </div>
         <div class="vens-card">
-          <h3 class="vens-card__t">Works with Trivy and Grype</h3>
-          <p class="vens-card__d">Auto-detected from the JSON report. Bring your own scanner, vens ranks the output.</p>
+          <h3 class="vens-card__t">Trivy or Grype in</h3>
+          <p class="vens-card__d">OpenAI, Anthropic, Google AI or local Ollama answers the questions.</p>
         </div>
         <div class="vens-card">
-          <h3 class="vens-card__t">Machine-readable VEX</h3>
-          <p class="vens-card__d">Standard CycloneDX VEX. Filter on severity in CI, or feed it to Dependency-Track.</p>
-        </div>
-        <div class="vens-card">
-          <h3 class="vens-card__t">Model-agnostic</h3>
-          <p class="vens-card__d">OpenAI, Anthropic, Google AI, or fully local with Ollama. Swap providers with a flag.</p>
-        </div>
-        <div class="vens-card">
-          <h3 class="vens-card__t">Auditable by design</h3>
-          <p class="vens-card__d"><code>--attest</code> writes a CycloneDX attestation: model, hashes, and reasoning, so every score can be reproduced.</p>
-        </div>
-        <div class="vens-card">
-          <h3 class="vens-card__t">Benchmarked up to v0.6</h3>
-          <p class="vens-card__d">We measured 12 LLMs on vens's scoring up to v0.6, where the model returned four numbers per CVE. It has not been rerun on v0.7.0. <a href="{{ 'blog/which-llm-should-score-your-cves/' | url }}">See the results.</a></p>
+          <h3 class="vens-card__t">Audit record</h3>
+          <p class="vens-card__d"><code>--attest</code> writes a CycloneDX attestation of the run: model, input hashes, answers.</p>
         </div>
       </div>
     </div>
   </section>
 
   <!-- ===================== QUICKSTART ===================== -->
-  <section class="vens-section vens-section--band">
+  <section class="vens-section">
     <div class="vens-wrap vens-wrap--narrow" data-reveal>
-      <p class="vens-eyebrow vens-eyebrow--dark">Two commands in</p>
-      <h2 class="vens-h2">Score your first report.</h2>
+      <h2 class="vens-h2">Score your first report</h2>
       <pre class="vens-code"><code><span class="c"># 1. describe your system</span>
 <span class="k">cat</span> config.yaml
 schema_version: 2
@@ -140,45 +101,19 @@ context:
 <span class="k">vens</span> generate --config-file config.yaml \
   --sbom-serial-number "urn:uuid:$(uuidgen | tr '[:upper:]' '[:lower:]')" \
   report.json output.vex.json</code></pre>
-      <p class="vens-cta-inline"><a href="{{ 'getting-started/quickstart/' | url }}" class="md-button vens-btn vens-btn--primary">Full quickstart, 5 minutes</a></p>
+      <p class="vens-cta-inline"><a href="{{ 'getting-started/quickstart/' | url }}" class="md-button vens-btn vens-btn--primary">Full quickstart</a></p>
     </div>
   </section>
 
-  <!-- ===================== WHO / HONEST ===================== -->
-  <section class="vens-section">
-    <div class="vens-wrap" data-reveal>
-      <p class="vens-eyebrow vens-eyebrow--dark">Is vens for you?</p>
-      <div class="vens-who">
-        <ul class="vens-who__list">
-          <li><strong>Security engineers</strong> drowning in CVE backlogs from Trivy, Grype, or Dependency-Track.</li>
-          <li><strong>DevSecOps teams</strong> who need machine-readable VEX to filter findings in CI.</li>
-          <li><strong>Security architects</strong> who want a rating that includes business impact, not generic CVSS.</li>
-        </ul>
-        <div class="vens-who__aside">
-          <p><strong>Vens is not a scanner.</strong> You still need Trivy or Grype to find CVEs. Vens rates them in your context, for you to review.</p>
-          <p class="vens-who__links">Before you adopt it, read
-            <a href="{{ 'concepts/privacy-and-data-flow/' | url }}">privacy and data flow</a>,
-            <a href="{{ 'concepts/limitations/' | url }}">limitations</a>, and
-            <a href="{{ 'concepts/alternatives/' | url }}">vens vs alternatives</a>.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== DOCUMENTATION ===================== -->
+  <!-- ===================== LIMITS ===================== -->
   <section class="vens-section vens-section--band">
-    <div class="vens-wrap" data-reveal>
-      <p class="vens-eyebrow vens-eyebrow--dark">Documentation</p>
-      <h2 class="vens-h2">Jump straight in.</h2>
-      <div class="vens-docs">
-        <a class="vens-doc" href="{{ 'getting-started/quickstart/' | url }}"><span class="vens-doc__t">Quickstart, 5 min</span><span class="vens-doc__d">Your first VEX from a real image.</span></a>
-        <a class="vens-doc" href="{{ 'guides/github-actions/' | url }}"><span class="vens-doc__t">GitHub Actions</span><span class="vens-doc__d">Drop vens into your Trivy or Grype pipeline.</span></a>
-        <a class="vens-doc" href="{{ 'guides/configuration/' | url }}"><span class="vens-doc__t">Describe your context</span><span class="vens-doc__d">The config.yaml the ratings are computed from.</span></a>
-        <a class="vens-doc" href="{{ 'guides/prioritize-cves/' | url }}"><span class="vens-doc__t">Prioritize a CVE backlog</span><span class="vens-doc__d">The main use case.</span></a>
-        <a class="vens-doc" href="{{ 'reference/enrich/' | url }}"><span class="vens-doc__t">Enrich your report</span><span class="vens-doc__d">Fold OWASP scores back into Trivy.</span></a>
-        <a class="vens-doc" href="{{ 'reference/config-schema/' | url }}"><span class="vens-doc__t">config.yaml schema</span><span class="vens-doc__d">Every field, explained.</span></a>
-      </div>
+    <div class="vens-wrap vens-wrap--narrow" data-reveal>
+      <h2 class="vens-h2">What vens does not do</h2>
+      <ul class="vens-nots">
+        <li>It is not a scanner: Trivy or Grype finds the CVEs.</li>
+        <li>It does not check reachability: it rates what you declare in <code>config.yaml</code>.</li>
+        <li>Its v0.7.0 evaluation verdict is “requirements not met”: see <a href="{{ 'concepts/limitations/' | url }}">Limitations</a> and <a href="https://github.com/venslabs/vens-kpi/tree/main/campaigns/v0.7.0-c3">the campaign</a>.</li>
+      </ul>
     </div>
   </section>
 
