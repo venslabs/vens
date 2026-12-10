@@ -473,11 +473,12 @@ It loads with three warnings (W3, W4, W5), and `--strict` refuses it.
 
 vens v0.7.0 reads schema 2 only. A file without `schema_version` is refused with E1, and `schema_version: 1` with E2. Every key of schema 1 keeps its name, its values and its validation; `business_criticality` keeps its values with a new meaning.
 
-1. Add `schema_version: 2` at the top of the file.
-2. Reconfirm `business_criticality` against what each value now declares, the worst an exploit of the service could cost as Financial damage and Reputation damage (see [its table](#contextbusiness_criticality)): vens sets both factors from it. `critical` no longer means compliance-required; frameworks go in `compliance_requirements`.
-3. Declare `traceability`, `detection` and `data_subjects` for what is in place. vens does not derive them from `audit_requirement` or `controls`: a logging requirement is not a record, and an IDS or a SIEM does not show that this service's attempts are recorded.
-4. Set `listener: absent` for a job or a client that accepts no connection, `present` for a service that does.
-5. Run once and read the warnings. Fix any key refused as unknown (E3): schema 1 ignored a misspelled key, so `compliance_requirement:` (singular) used to drop your frameworks without a word.
+1. Upgrade every runner that reads the file first, CI included: vens v0.6 and earlier load a schema-2 file without an error and score it the old way.
+2. Add `schema_version: 2` at the top of the file.
+3. Reconfirm `business_criticality` against what each value now declares, the worst an exploit of the service could cost as Financial damage and Reputation damage (see [its table](#contextbusiness_criticality)): vens sets both factors from it. `critical` no longer means compliance-required; frameworks go in `compliance_requirements`.
+4. Declare `traceability`, `detection` and `data_subjects` for what is in place. vens does not derive them from `audit_requirement` or `controls`: a logging requirement is not a record, and an IDS or a SIEM does not show that this service's attempts are recorded.
+5. Set `listener: absent` for a job or a client that accepts no connection, `present` for a service that does.
+6. Run once and read the warnings. Fix any key refused as unknown (E3): schema 1 ignored a misspelled key, so `compliance_requirement:` (singular) used to drop your frameworks without a word.
 
 What each schema-1 key does once `schema_version: 2` is added and nothing else:
 
