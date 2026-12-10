@@ -78,6 +78,51 @@ Pre-install the vens binary and pass `bin-path`:
     llm-model: llama3.1
 ```
 
+## Without the action
+
+The same gate in plain `run:` steps, on an x86-64 Linux runner with Trivy installed (for example by `aquasecurity/setup-trivy`) and `IMAGE` set in the job's `env`:
+
+```yaml
+- name: Install vens
+  run: |
+    curl -sL https://github.com/venslabs/vens/releases/download/v0.7.0/vens-v0.7.0-linux-amd64.tar.gz | tar -xz
+    sudo mv vens /usr/local/bin/
+
+- name: Scan image
+  run: trivy image "$IMAGE" --format json --output report.json
+
+- name: Generate contextual VEX
+  env:
+    OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+    OPENAI_MODEL: gpt-5.4-mini
+    # One serial per service, the same on every build; a repository variable once you have several services.
+    SBOM_UUID: urn:uuid:3e671687-395b-41f5-a30f-a58921a69b79
+  run: |
+    vens generate \
+      --config-file .vens/config.yaml \
+      --sbom-serial-number "$SBOM_UUID" \
+      report.json vex.json
+
+- name: Fail on high contextual risk
+  run: |
+    HIGH_COUNT=$(jq '[.vulnerabilities[] | select(any(.ratings[]?; .method == "OWASP" and (.severity | IN("high", "critical"))))] | length' vex.json)
+    if [ "$HIGH_COUNT" -gt 0 ]; then
+      echo "::error::$HIGH_COUNT CVEs above contextual threshold"
+      jq '[.vulnerabilities[] | {id} + (.ratings[]? | select(.method == "OWASP" and (.severity | IN("high", "critical"))) | {score, severity})]' vex.json
+      exit 1
+    fi
+
+- name: Upload VEX
+  uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+  with:
+    name: vex
+    path: vex.json
+```
+
+The gate fails the build when at least one vulnerability has an OWASP severity of `high` or `critical`; edit both `IN(...)` filters to gate on other severities. It reads the severity, as `fail-on-severity` does for the level you set and every level above it: the severity comes from OWASP's matrix and is never `info`. Text in a CVE's title or description can lower its vens rating, so don't let this gate be the only thing that clears a finding the scanner rates higher: see [limitation 14](../concepts/limitations.md#14-instructions-in-a-cves-text-can-change-its-rating).
+
+On an air-gapped runner, install vens from a copy of the release archive, export `OLLAMA_MODEL` and `OLLAMA_HOST` for your Ollama server instead of the OpenAI variables, and add `--llm ollama` to `vens generate`: without the flag, vens picks OpenAI.
+
 ## For details
 
 See the [vens-action README](https://github.com/venslabs/vens-action#readme) for the full input/output reference and platform support notes.
