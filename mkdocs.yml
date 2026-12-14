@@ -1,5 +1,5 @@
 site_name: Vens
-site_description: Prioritize vulnerabilities in your system's context, not just by the generic CVSS score.
+site_description: Prioritize Trivy and Grype vulnerabilities by the exposure, data sensitivity and business criticality you declare, using OWASP Risk Rating.
 site_url: https://venslabs.github.io/vens/
 repo_url: https://github.com/venslabs/vens
 repo_name: venslabs/vens
@@ -64,6 +64,9 @@ plugins:
   - git-revision-date-localized:
       enable_creation_date: true
       fallback_to_build_date: true
+
+validation:
+  anchors: warn
 
 exclude_docs: |
   TRIVY_PLUGIN.md
