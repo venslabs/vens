@@ -1,6 +1,6 @@
 ---
 template: home.html
-title: Vens — Prioritize vulnerabilities by real risk, not just the generic CVSS score
+title: Vens — Rate each CVE by the context you declare
 hide:
   - navigation
   - toc
