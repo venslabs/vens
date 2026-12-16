@@ -56,7 +56,7 @@
     <div class="vens-wrap vens-wrap--center" data-reveal>
       <h2 class="vens-h2">How it works</h2>
       <figure class="vens-logic">
-        <img src="{{ 'assets/vens-logic.png' | url }}" width="2400" height="1366" loading="lazy" alt="vens takes a scanner report and your system context, asks an LLM closed questions on up to 7 of the 16 OWASP factors for every CVE, sets the other factors and computes the rating itself in Go, and emits a CycloneDX VEX plus a CDXA attestation that a CI gate and Dependency-Track consume">
+        <img src="{{ 'assets/vens-logic.png' | url }}" width="2400" height="1697" loading="lazy" alt="vens takes a scanner report and your system context, asks an LLM closed questions on up to 7 of the 16 OWASP factors for every CVE, sets the other factors and computes the rating itself in Go, and emits a CycloneDX VEX that a CI gate, Dependency-Track and DefectDojo consume, plus an optional CDXA attestation">
         <figcaption>The LLM answers closed questions; vens sets every OWASP factor and computes the rating in Go.</figcaption>
       </figure>
     </div>
@@ -69,7 +69,7 @@
       <div class="vens-cards">
         <div class="vens-card">
           <h3 class="vens-card__t">CycloneDX VEX</h3>
-          <p class="vens-card__d">One OWASP rating per CVE, for a CI gate and Dependency-Track.</p>
+          <p class="vens-card__d">One OWASP rating per CVE, for a CI gate, Dependency-Track or DefectDojo.</p>
         </div>
         <div class="vens-card">
           <h3 class="vens-card__t">Trivy or Grype in</h3>
