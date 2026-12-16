@@ -35,6 +35,7 @@ What reads the ratings:
 - **[`vens enrich`](../reference/enrich.md)** copies each rating into a Trivy JSON report, under `Custom`.
 - **A CI gate** on `ratings[].severity`, as in the **[GitHub Actions guide](../guides/github-actions.md)**.
 - **[Dependency-Track 5.1+](../guides/dependency-track.md)** shows the OWASP vector and score on each matching finding.
+- **[DefectDojo](../guides/defectdojo.md)** imports it as findings with the vens severity.
 - **Your own scripts**: `jq` on `ratings[].severity`, then `ratings[].score`.
 
 ---
