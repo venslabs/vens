@@ -56,7 +56,8 @@
     <div class="vens-wrap vens-wrap--center" data-reveal>
       <h2 class="vens-h2">How it works</h2>
       <figure class="vens-logic">
-        <img src="{{ 'assets/vens-logic.png' | url }}" width="2400" height="1697" loading="lazy" alt="vens takes a scanner report and your system context, asks an LLM closed questions on up to 7 of the 16 OWASP factors for every CVE, sets the other factors and computes the rating itself in Go, and emits a CycloneDX VEX that a CI gate, Dependency-Track and DefectDojo consume, plus an optional CDXA attestation">
+        <img class="vens-logic__light" src="{{ 'assets/vens-logic.png' | url }}" width="2400" height="1631" loading="lazy" alt="vens reads a Trivy or Grype scan report and your config.yaml. An LLM picks fixed answers on up to 7 of the 16 OWASP factors, vens computes the severity in code and writes a CycloneDX VEX, one OWASP rating per CVE, that a CI gate, Dependency-Track and DefectDojo read, plus an optional CDXA audit trail">
+        <img class="vens-logic__dark" src="{{ 'assets/vens-logic-dark.png' | url }}" width="2400" height="1631" loading="lazy" alt="vens reads a Trivy or Grype scan report and your config.yaml. An LLM picks fixed answers on up to 7 of the 16 OWASP factors, vens computes the severity in code and writes a CycloneDX VEX, one OWASP rating per CVE, that a CI gate, Dependency-Track and DefectDojo read, plus an optional CDXA audit trail">
         <figcaption>The LLM answers closed questions; vens sets every OWASP factor and computes the rating in Go.</figcaption>
       </figure>
     </div>

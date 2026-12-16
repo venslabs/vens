@@ -90,7 +90,7 @@ vens enrich --vex vex.json report.json \
 
 Trivy has no field for an OWASP rating, and its `--vex` flag only consumes VEX statuses (`analysis.state`), which Vens never emits. Pointing `trivy --vex` at a Vens VEX has no visible effect.
 
-`vens enrich` is the way to carry the score into a Trivy report. The VEX itself is for consumers that read ratings, such as Dependency-Track.
+`vens enrich` is the way to carry the score into a Trivy report. The VEX itself is for consumers that read ratings, such as Dependency-Track or DefectDojo.
 
 ---
 

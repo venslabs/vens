@@ -204,6 +204,12 @@ Each `batch-NNNNN.response` is the model's reply to one question, answers and re
 
 ---
 
+## DefectDojo findings are named `None:None`
+
+DefectDojo does not resolve the BOM-links of the VEX yet ([DefectDojo#17208](https://github.com/DefectDojo/django-DefectDojo/pull/17208)). Until your DefectDojo has the fix, import [one merged file](guides/defectdojo.md#until-the-fix-ships-one-file).
+
+---
+
 ## Still stuck?
 
 Open an issue at [github.com/venslabs/vens/issues](https://github.com/venslabs/vens/issues) with the exact command line, your `vens --version`, the `config.yaml`, and the `--debug-dir` files that show the problem. Redact them first: the prompts hold your `notes` verbatim.
