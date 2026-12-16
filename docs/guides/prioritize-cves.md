@@ -73,6 +73,8 @@ jq '.Results[]?.Vulnerabilities[]? | {VulnerabilityID, Severity, owasp_severity:
 
 **Dependency-Track 5.1+.** It shows the OWASP vector and score on each finding, but keeps the finding's own severity and ignores the `vens:*` properties, so it cannot keep the two lists apart. See [Send the scores to Dependency-Track](dependency-track.md).
 
+**DefectDojo.** It imports the VEX as findings and keeps the vens severity only, without the vector or the score. See [Import the VEX into DefectDojo](defectdojo.md).
+
 To hide CVEs below a contextual threshold, filter the VEX with `jq`, or drop them in your dashboard.
 
 ---

@@ -284,8 +284,7 @@
 /* ---------- how it works ---------- */
 .vens-wrap--center .vens-h2 { text-align: center; max-width: none; }
 .vens-logic { margin: 0 auto; max-width: 58rem; text-align: center; }
-/* a white frame around the diagram, the same white as its PNG, so it keeps a
-   light ground in the slate scheme */
+/* a white frame around the light diagram, the same white as its PNG */
 .vens-logic img {
   display: block;
   width: 100%;
@@ -296,6 +295,10 @@
   border-radius: 0.75rem;
   padding: clamp(0.6rem, 2.5vw, 1.6rem);
 }
+/* the slate scheme shows the dark diagram, on a transparent ground */
+.vens-logic img.vens-logic__dark { display: none; }
+[data-md-color-scheme="slate"] .vens-logic img.vens-logic__light { display: none; }
+[data-md-color-scheme="slate"] .vens-logic img.vens-logic__dark { display: block; background: transparent; }
 .vens-logic figcaption { font-size: 0.88rem; color: var(--vens-muted); margin-top: 0.9rem; }
 .vens-nots a { color: var(--vens-accent-ink); font-weight: 600; }
 
