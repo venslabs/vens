@@ -36,6 +36,7 @@ trivy plugin install github.com/venslabs/vens
 ```
 
 In GitHub Actions, use [vens-action](https://github.com/marketplace/actions/vens-action): see the [GitHub Actions guide](https://venslabs.github.io/vens/guides/github-actions/).
+In GitLab CI, use the [vens component](https://gitlab.com/explore/catalog/venslabs/vens-component): see the [GitLab CI guide](https://venslabs.github.io/vens/guides/gitlab-ci/).
 
 ## Quick Example
 
@@ -88,6 +89,7 @@ Every flag of [`vens generate`](https://venslabs.github.io/vens/reference/genera
 - [Quickstart](https://venslabs.github.io/vens/getting-started/quickstart/): your first VEX
 - [config.yaml reference](https://venslabs.github.io/vens/reference/config-schema/): every field
 - [GitHub Actions](https://venslabs.github.io/vens/guides/github-actions/): rate and gate in CI
+- [GitLab CI](https://venslabs.github.io/vens/guides/gitlab-ci/): the same in a GitLab pipeline
 - [Dependency-Track](https://venslabs.github.io/vens/guides/dependency-track/): the ratings on your findings
 - [DefectDojo](https://venslabs.github.io/vens/guides/defectdojo/): findings with the vens severity
 - [Limitations](https://venslabs.github.io/vens/concepts/limitations/): vens does not check reachability, and the evaluation of v0.7.0 reads ["requirements not met"](https://github.com/venslabs/vens-kpi/tree/main/campaigns/v0.7.0-c3)

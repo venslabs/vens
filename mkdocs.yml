@@ -83,6 +83,7 @@ nav:
       - Prioritize a CVE backlog: guides/prioritize-cves.md
       - Describe your context: guides/configuration.md
       - GitHub Actions: guides/github-actions.md
+      - GitLab CI: guides/gitlab-ci.md
       - Send the scores to Dependency-Track: guides/dependency-track.md
       - Import the VEX into DefectDojo: guides/defectdojo.md
   - Concepts:
