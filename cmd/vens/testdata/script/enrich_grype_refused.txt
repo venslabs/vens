@@ -1,0 +1,18 @@
+# Test vens enrich refuses a Grype report instead of printing an empty Trivy report
+
+! exec vens enrich --vex vex.json --output enriched-report.json report.json
+stderr 'Grype report: enrich reads Trivy JSON reports only'
+! exists enriched-report.json
+
+-- vex.json --
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "vulnerabilities": []
+}
+-- report.json --
+{
+  "matches": [],
+  "source": {"type": "image", "target": {"userInput": "alpine:3.21"}},
+  "descriptor": {"name": "grype", "version": "0.109.1"}
+}

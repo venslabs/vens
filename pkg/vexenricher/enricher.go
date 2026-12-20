@@ -116,6 +116,10 @@ func New(vexData []byte) (*VEXEnricher, error) {
 
 // EnrichReport enriches a Trivy report with OWASP ratings from VEX
 func (e *VEXEnricher) EnrichReport(ctx context.Context, reportData []byte) (*trivytypes.Report, error) {
+	if err := checkTrivyReport(reportData); err != nil {
+		return nil, err
+	}
+
 	var report trivytypes.Report
 	if err := json.Unmarshal(reportData, &report); err != nil {
 		return nil, fmt.Errorf("failed to unmarshal Trivy report: %w", err)
@@ -147,6 +151,26 @@ func (e *VEXEnricher) EnrichReport(ctx context.Context, reportData []byte) (*tri
 	}
 
 	return &report, nil
+}
+
+// checkTrivyReport refuses anything that is not a Trivy JSON report. Read as a
+// trivytypes.Report, a Grype report or any other JSON object comes out empty,
+// so enrich would print a report with no vulnerability in it, as if the scan
+// had found nothing.
+func checkTrivyReport(data []byte) error {
+	var top map[string]json.RawMessage
+	if err := json.Unmarshal(data, &top); err != nil {
+		return fmt.Errorf("failed to unmarshal Trivy report: %w", err)
+	}
+	if _, ok := top["matches"]; ok {
+		return fmt.Errorf("this is a Grype report: enrich reads Trivy JSON reports only")
+	}
+	_, hasResults := top["Results"]
+	_, hasSchemaVersion := top["SchemaVersion"]
+	if !hasResults && !hasSchemaVersion {
+		return fmt.Errorf("not a Trivy JSON report: it has neither Results nor SchemaVersion")
+	}
+	return nil
 }
 
 // applyRating sets the OWASP score (and, if present, the OWASP Risk Rating

@@ -512,3 +512,33 @@ func TestEnrichReport_RatingPolicy(t *testing.T) {
 		})
 	}
 }
+
+func TestEnrichReport_RefusesNonTrivy(t *testing.T) {
+	enricher, err := New([]byte(`{"bomFormat":"CycloneDX","specVersion":"1.6"}`))
+	require.NoError(t, err)
+
+	tests := []struct {
+		name    string
+		report  string
+		wantErr string
+	}{
+		{name: "grype report", report: `{"matches":[],"source":{"type":"image"},"descriptor":{"name":"grype"}}`, wantErr: "Grype report"},
+		{name: "unknown object", report: `{"foo":"bar"}`, wantErr: "not a Trivy JSON report"},
+		{name: "not an object", report: `[]`, wantErr: "failed to unmarshal Trivy report"},
+		{name: "empty trivy scan", report: `{"SchemaVersion":2,"ArtifactName":"alpine:3.21","ArtifactType":"container_image"}`},
+		{name: "trivy scan with results", report: `{"Results":[{"Target":"t","Vulnerabilities":[{"VulnerabilityID":"CVE-2024-1"}]}]}`},
+	}
+	for _, tt := range tests {
+		t.Run(tt.name, func(t *testing.T) {
+			got, err := enricher.EnrichReport(context.Background(), []byte(tt.report))
+			if tt.wantErr != "" {
+				require.Error(t, err)
+				assert.Contains(t, err.Error(), tt.wantErr)
+				assert.Nil(t, got)
+				return
+			}
+			require.NoError(t, err)
+			require.NotNil(t, got)
+		})
+	}
+}
