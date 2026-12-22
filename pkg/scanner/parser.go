@@ -15,10 +15,10 @@
 package scanner
 
 import (
-	"encoding/json"
 	"fmt"
 
 	"github.com/venslabs/vens/pkg/generator"
+	"github.com/venslabs/vens/pkg/scanner/reportformat"
 )
 
 // ReportScanner interface for different vulnerability scanner formats.
@@ -42,23 +42,11 @@ const (
 // DetectFormat automatically detects the scanner format by examining JSON structure.
 // Returns the appropriate scanner or an error if format is unknown.
 func DetectFormat(data []byte) (ReportScanner, error) {
-	// Unmarshal into a generic map to detect discriminator fields
-	var raw map[string]any
-	if err := json.Unmarshal(data, &raw); err != nil {
-		return nil, fmt.Errorf("failed to unmarshal JSON: %w", err)
+	format, err := reportformat.Detect(data)
+	if err != nil {
+		return nil, err
 	}
-
-	// Grype reports have a "matches" field at the root
-	if _, hasMatches := raw["matches"]; hasMatches {
-		return &GrypeScanner{}, nil
-	}
-
-	// Trivy reports have a "Results" field at the root
-	if _, hasResults := raw["Results"]; hasResults {
-		return &TrivyScanner{}, nil
-	}
-
-	return nil, fmt.Errorf("unknown report format: unable to detect scanner type")
+	return NewScanner(ScannerType(format))
 }
 
 // NewScanner creates a scanner for the specified scanner type.

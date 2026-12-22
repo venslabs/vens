@@ -17,11 +17,15 @@ package vexenricher
 import (
 	"context"
 	"encoding/json"
+	"errors"
 	"fmt"
 	"log/slog"
+	"regexp"
 
 	cdx "github.com/CycloneDX/cyclonedx-go"
 	trivytypes "github.com/aquasecurity/trivy/pkg/types"
+
+	"github.com/venslabs/vens/pkg/scanner/reportformat"
 )
 
 // VEXEnricher enriches Trivy reports with VEX ratings using simple Vulnerability ID matching
@@ -48,6 +52,31 @@ type VEXEnricher struct {
 	// version of the rules its ratings follow; "" when the VEX carries none,
 	// which predates version 2.
 	RatingPolicy string
+	// SerialNumber and Version identify the VEX; see BOMLink.
+	SerialNumber string
+	Version      int
+}
+
+// serialNumberPattern is the CycloneDX schema's pattern for serialNumber.
+var serialNumberPattern = regexp.MustCompile(`^urn:uuid:([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})$`)
+
+// BOMLink is the CycloneDX BOM-Link of the VEX, urn:cdx:<uuid>/<version>. It
+// is "" when the VEX's serialNumber does not follow the schema: a link built
+// from it would not match the schema's BOM-Link pattern either.
+func (e *VEXEnricher) BOMLink() string {
+	m := serialNumberPattern.FindStringSubmatch(e.SerialNumber)
+	if m == nil {
+		return ""
+	}
+	version := e.Version
+	if version < 0 {
+		return ""
+	}
+	if version == 0 {
+		// Left out of the VEX: the schema's default.
+		version = 1
+	}
+	return fmt.Sprintf("urn:cdx:%s/%d", m[1], version)
 }
 
 // The properties vens generate writes on each VEX vulnerability
@@ -73,6 +102,8 @@ func New(vexData []byte) (*VEXEnricher, error) {
 		OWASPSeverityPerVulnID:    make(map[string]string),
 		ImpactProvenancePerVulnID: make(map[string]string),
 		ImpactBasisPerVulnID:      make(map[string]string),
+		SerialNumber:              vexDoc.SerialNumber,
+		Version:                   vexDoc.Version,
 	}
 	if vexDoc.Metadata != nil {
 		enricher.RatingPolicy = propertyValue(vexDoc.Metadata.Properties, ratingPolicyProperty)
@@ -158,17 +189,14 @@ func (e *VEXEnricher) EnrichReport(ctx context.Context, reportData []byte) (*tri
 // so enrich would print a report with no vulnerability in it, as if the scan
 // had found nothing.
 func checkTrivyReport(data []byte) error {
-	var top map[string]json.RawMessage
-	if err := json.Unmarshal(data, &top); err != nil {
+	format, err := reportformat.Detect(data)
+	switch {
+	case errors.Is(err, reportformat.ErrUnknown):
+		return fmt.Errorf("not a Trivy JSON report: %w", err)
+	case err != nil:
 		return fmt.Errorf("failed to unmarshal Trivy report: %w", err)
-	}
-	if _, ok := top["matches"]; ok {
-		return fmt.Errorf("this is a Grype report: enrich reads Trivy JSON reports only")
-	}
-	_, hasResults := top["Results"]
-	_, hasSchemaVersion := top["SchemaVersion"]
-	if !hasResults && !hasSchemaVersion {
-		return fmt.Errorf("not a Trivy JSON report: it has neither Results nor SchemaVersion")
+	case format == reportformat.Grype:
+		return errors.New("this is a Grype report: enrich reads Trivy JSON reports only")
 	}
 	return nil
 }

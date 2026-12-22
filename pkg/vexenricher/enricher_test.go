@@ -542,3 +542,29 @@ func TestEnrichReport_RefusesNonTrivy(t *testing.T) {
 		})
 	}
 }
+
+func TestBOMLink(t *testing.T) {
+	const id = "3e671687-395b-41f5-a30f-a58921a69b79"
+	tests := []struct {
+		name   string
+		header string
+		want   string
+	}{
+		{name: "serial and version", header: `"serialNumber":"urn:uuid:` + id + `","version":2`, want: "urn:cdx:" + id + "/2"},
+		{name: "version left out defaults to 1", header: `"serialNumber":"urn:uuid:` + id + `"`, want: "urn:cdx:" + id + "/1"},
+		{name: "version 0 reads as left out", header: `"serialNumber":"urn:uuid:` + id + `","version":0`, want: "urn:cdx:" + id + "/1"},
+		{name: "negative version", header: `"serialNumber":"urn:uuid:` + id + `","version":-1`, want: ""},
+		{name: "no serial", header: `"version":1`, want: ""},
+		{name: "uuid without urn prefix", header: `"serialNumber":"` + id + `"`, want: ""},
+		{name: "uppercase uuid", header: `"serialNumber":"urn:uuid:3E671687-395B-41F5-A30F-A58921A69B79"`, want: ""},
+		{name: "not a uuid", header: `"serialNumber":"urn:uuid:not-a-uuid"`, want: ""},
+		{name: "trailing text", header: `"serialNumber":"urn:uuid:` + id + `x"`, want: ""},
+	}
+	for _, tt := range tests {
+		t.Run(tt.name, func(t *testing.T) {
+			e, err := New([]byte(`{"bomFormat":"CycloneDX","specVersion":"1.6",` + tt.header + `}`))
+			require.NoError(t, err)
+			assert.Equal(t, tt.want, e.BOMLink())
+		})
+	}
+}

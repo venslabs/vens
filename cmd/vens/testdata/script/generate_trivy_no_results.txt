@@ -1,0 +1,21 @@
+# A Trivy scan that found nothing can leave Results out; auto-detection still reads it as Trivy
+
+exec vens generate --llm=mock --config-file=config.yaml --sbom-serial-number=urn:uuid:88888888-8888-8888-8888-888888888888 report.json output.cdx.json
+stderr 'No vulnerabilities found'
+exists output.cdx.json
+
+-- config.yaml --
+schema_version: 2
+project:
+  name: "trivy-no-results-test"
+  description: "Test project for a Trivy report without Results"
+context:
+  exposure: "internet"
+  data_sensitivity: "high"
+  business_criticality: "critical"
+-- report.json --
+{
+  "SchemaVersion": 2,
+  "ArtifactName": "nginx:1.25",
+  "ArtifactType": "container_image"
+}

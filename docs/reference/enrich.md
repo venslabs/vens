@@ -55,6 +55,10 @@ Path to a CycloneDX VEX document produced by [`vens generate`](generate.md).
 
 Path to write the enriched report. Default: stdout.
 
+### `--output-format <format>`
+
+`trivy` (default) writes the Trivy report with the ratings added. `sarif` writes SARIF 2.1.0 for GitHub code scanning and GitLab; see **[SARIF output](#sarif-output)**.
+
 ---
 
 ## Examples
@@ -83,6 +87,35 @@ vens enrich --vex vex.json report.json \
 ```
 
 `Severity` is Trivy's own rating, unchanged. `owasp_severity` is the contextual severity band; `owasp_score` is the raw score on the 0 to 81 scale. A CVE the VEX did not score comes back with both as `null`.
+
+---
+
+## SARIF output
+
+`--output-format sarif` turns the same report and VEX into SARIF, with no LLM call:
+
+```bash
+vens enrich --vex vex.json --output-format sarif --output vens.sarif report.json
+```
+
+Upload `vens.sarif` in place of Trivy's vulnerability SARIF, never both: two uploads give every CVE twice. vens only writes vulnerabilities, so if your Trivy scan also looks for secrets, misconfigurations or licenses, keep a Trivy SARIF for those (`--scanners secret,misconfig,license`) under its own category. In GitHub Actions:
+
+```yaml
+- uses: github/codeql-action/upload-sarif@v3
+  with:
+    sarif_file: vens.sarif
+    category: vens
+```
+
+Several images in one repository: give each upload its own category (`vens-api`, `vens-worker`), or each upload replaces the alerts of the one before.
+
+What it contains:
+
+- One result per CVE, package and location, under a rule named after the CVE and the package (`CVE-2024-1234/openssl`). Rows that share all three, such as two versions of one package in a lockfile, become one result at the higher severity, and its message names the other versions.
+- GitHub's security severity comes from the OWASP band, at a fixed value per band (critical 9.5, high 8.0, medium 5.5, low 2.0), never from the 0–81 score. An info band is a note. GitLab reads each result's own band, written as `rank` (critical 95, high 80, medium 55, low 20, info 0).
+- The message gives the CVE, the package and its version, the band, the score, the fixed version and the vector.
+- A row the VEX does not rate stays in with the scanner's severity, and its message says it is not rated by vens, so this SARIF can replace the scanner's. A rating with a score but no band also keeps the scanner's severity, and the message gives the score.
+- The location is the package path when Trivy gives one, the image name without tag or digest for an image's OS packages, else the scanned file (a lockfile, a binary), always at line 1. A version in that path (a Python `dist-info` directory, a jar name) is written as `*`, and the real path is in the result's `path` property. The fingerprint uses the rule and this location, never the band or the score: a new rating or a version bump that fixes nothing keeps the same alert on GitHub and the same finding on GitLab.
 
 ---
 

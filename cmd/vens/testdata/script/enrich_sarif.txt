@@ -1,0 +1,51 @@
+# Test vens enrich --output-format sarif writes SARIF from the report and the VEX,
+# and refuses an unknown output format
+
+exec vens enrich --vex vex.json --output-format sarif --output vens.sarif report.json
+exists vens.sarif
+grep '"version": "2.1.0"' vens.sarif
+grep '"name": "vens"' vens.sarif
+grep '"ruleId": "CVE-2024-1234/openssl"' vens.sarif
+grep '"security-severity": "8.0"' vens.sarif
+grep 'CVE-2024-1234 in openssl@3.0.13: OWASP high, score 45.5/81. Fixed in 3.0.14.' vens.sarif
+grep 'CVE-2024-5678 in zlib@1.3: not rated by vens, scanner severity LOW.' vens.sarif
+grep '"vens-vex": "urn:cdx:3e671687-395b-41f5-a30f-a58921a69b79/1"' vens.sarif
+
+! exec vens enrich --vex vex.json --output-format html report.json
+stderr 'unknown output format .{1,2}html.{1,2}: use trivy or sarif'
+
+-- vex.json --
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:3e671687-395b-41f5-a30f-a58921a69b79",
+  "version": 1,
+  "vulnerabilities": [
+    {
+      "id": "CVE-2024-1234",
+      "ratings": [
+        {
+          "method": "OWASP",
+          "score": 45.5,
+          "severity": "high",
+          "vector": "SL:7/M:7/O:7/S:7/ED:6/EE:6/A:6/ID:3/LC:7/LI:7/LAV:7/LAC:7/FD:7/RD:7/NC:7/PV:7"
+        }
+      ]
+    }
+  ]
+}
+-- report.json --
+{
+  "SchemaVersion": 2,
+  "ArtifactName": "app:1.0",
+  "ArtifactType": "container_image",
+  "Results": [
+    {
+      "Target": "app:1.0 (debian 13.3)",
+      "Vulnerabilities": [
+        {"VulnerabilityID": "CVE-2024-1234", "PkgName": "openssl", "InstalledVersion": "3.0.13", "FixedVersion": "3.0.14", "Severity": "CRITICAL"},
+        {"VulnerabilityID": "CVE-2024-5678", "PkgName": "zlib", "InstalledVersion": "1.3", "Severity": "LOW"}
+      ]
+    }
+  ]
+}
