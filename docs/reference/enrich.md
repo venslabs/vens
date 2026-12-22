@@ -41,7 +41,7 @@ Use it when your downstream tooling reads Trivy JSON directly and does not know 
 
 | Argument | Description |
 |---|---|
-| `REPORT_FILE` | Path to a Trivy JSON report (positional, required). |
+| `REPORT_FILE` | Path to a Trivy JSON report (positional, required). A Grype report, or any other JSON, is refused with an error. |
 
 ---
 
