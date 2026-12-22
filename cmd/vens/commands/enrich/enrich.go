@@ -31,8 +31,8 @@ import (
 func New() *cobra.Command {
 	cmd := &cobra.Command{
 		Use:                   "enrich --vex VEX_FILE REPORT_FILE",
-		Short:                 "Enrich a Trivy report with VEX ratings",
-		Long:                  "Enrich a Trivy vulnerability report with VEX (Vulnerability Exploitability eXchange) ratings, applying only the ratings from the VEX document.",
+		Short:                 "Add VEX ratings to a Trivy report, or render it as SARIF",
+		Long:                  "Copy the OWASP ratings of a vens VEX into a Trivy vulnerability report, or render that report as SARIF 2.1.0 for GitHub code scanning and GitLab with --output-format sarif. Only the ratings of the VEX are applied, and no LLM is called.",
 		Example:               Example(),
 		RunE:                  action,
 		DisableFlagsInUseLine: true,
@@ -57,7 +57,7 @@ func Example() string {
   export OPENAI_API_KEY=...
   export OPENAI_MODEL=gpt-5.4-mini
 
-  trivy image nginx:1.25 --format=json --severity HIGH,CRITICAL > report.json
+  trivy image nginx:1.25 --format=json > report.json
   SBOM_UUID="urn:uuid:$(uuidgen | tr '[:upper:]' '[:lower:]')"
 
   %s generate --config-file config.yaml --sbom-serial-number "$SBOM_UUID" report.json vex.cdx.json

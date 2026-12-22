@@ -117,7 +117,7 @@ vens generate --input-format grype --config-file c.yaml --sbom-serial-number "$S
 
 ### `--output-format <auto|cyclonedxvex>`
 
-Output format. Default: `auto`. Currently only `cyclonedxvex` is supported.
+Output format. Default: `auto`. Only `cyclonedxvex`: for SARIF, run [`vens enrich --output-format sarif`](enrich.md#sarif-output) on the VEX.
 
 ### `--cyclonedx-spec-version <1.6|1.7>`
 

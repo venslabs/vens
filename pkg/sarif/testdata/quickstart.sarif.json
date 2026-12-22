@@ -1906,7 +1906,7 @@
           "ruleIndex": 0,
           "level": "error",
           "message": {
-            "text": "CVE-2005-2541 in tar@1.35+dfsg-3.1: OWASP critical, score 57.69/81. No fixed version yet. Vector SL:9/M:9/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:7/LI:7/LAV:7/LAC:7/FD:7/RD:5/NC:7/PV:7."
+            "text": "CVE-2005-2541 in tar@1.35+dfsg-3.1: OWASP critical, score 57.69/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:9/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:7/LI:7/LAV:7/LAC:7/FD:7/RD:5/NC:7/PV:7."
           },
           "locations": [
             {
@@ -1930,6 +1930,7 @@
             "owasp-score": 57.69,
             "owasp-severity": "critical",
             "owasp-vector": "SL:9/M:9/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:7/LI:7/LAV:7/LAC:7/FD:7/RD:5/NC:7/PV:7",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -1938,7 +1939,7 @@
           "ruleIndex": 1,
           "level": "error",
           "message": {
-            "text": "CVE-2007-5686 in login.defs@1:4.17.4-2: OWASP critical, score 36.75/81. No fixed version yet. Vector SL:9/M:4/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:9/LI:9/LAV:9/LAC:7/FD:7/RD:5/NC:5/PV:7. Impact unknown: the CVE has no CVSS v3 vector, so the technical impacts were taken at their worst level."
+            "text": "CVE-2007-5686 in login.defs@1:4.17.4-2: OWASP critical, score 36.75/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:4/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:9/LI:9/LAV:9/LAC:7/FD:7/RD:5/NC:5/PV:7. Impact unknown: the CVE has no CVSS v3 vector, so the technical impacts were taken at their worst level."
           },
           "locations": [
             {
@@ -1962,6 +1963,7 @@
             "owasp-score": 36.75,
             "owasp-severity": "critical",
             "owasp-vector": "SL:9/M:4/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:9/LI:9/LAV:9/LAC:7/FD:7/RD:5/NC:5/PV:7",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -1970,7 +1972,7 @@
           "ruleIndex": 2,
           "level": "error",
           "message": {
-            "text": "CVE-2007-5686 in passwd@1:4.17.4-2: OWASP critical, score 36.75/81. No fixed version yet. Vector SL:9/M:4/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:9/LI:9/LAV:9/LAC:7/FD:7/RD:5/NC:5/PV:7. Impact unknown: the CVE has no CVSS v3 vector, so the technical impacts were taken at their worst level."
+            "text": "CVE-2007-5686 in passwd@1:4.17.4-2: OWASP critical, score 36.75/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:4/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:9/LI:9/LAV:9/LAC:7/FD:7/RD:5/NC:5/PV:7. Impact unknown: the CVE has no CVSS v3 vector, so the technical impacts were taken at their worst level."
           },
           "locations": [
             {
@@ -1994,6 +1996,7 @@
             "owasp-score": 36.75,
             "owasp-severity": "critical",
             "owasp-vector": "SL:9/M:4/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:9/LI:9/LAV:9/LAC:7/FD:7/RD:5/NC:5/PV:7",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -2002,7 +2005,7 @@
           "ruleIndex": 8,
           "level": "error",
           "message": {
-            "text": "CVE-2013-4392 in libsystemd0@257.9-1~deb13u1: OWASP critical, score 36.75/81. No fixed version yet. Vector SL:9/M:4/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:9/LI:9/LAV:9/LAC:7/FD:7/RD:5/NC:5/PV:7. Impact unknown: the CVE has no CVSS v3 vector, so the technical impacts were taken at their worst level."
+            "text": "CVE-2013-4392 in libsystemd0@257.9-1~deb13u1: OWASP critical, score 36.75/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:4/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:9/LI:9/LAV:9/LAC:7/FD:7/RD:5/NC:5/PV:7. Impact unknown: the CVE has no CVSS v3 vector, so the technical impacts were taken at their worst level."
           },
           "locations": [
             {
@@ -2026,6 +2029,7 @@
             "owasp-score": 36.75,
             "owasp-severity": "critical",
             "owasp-vector": "SL:9/M:4/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:9/LI:9/LAV:9/LAC:7/FD:7/RD:5/NC:5/PV:7",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -2034,7 +2038,7 @@
           "ruleIndex": 9,
           "level": "error",
           "message": {
-            "text": "CVE-2013-4392 in libudev1@257.9-1~deb13u1: OWASP critical, score 36.75/81. No fixed version yet. Vector SL:9/M:4/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:9/LI:9/LAV:9/LAC:7/FD:7/RD:5/NC:5/PV:7. Impact unknown: the CVE has no CVSS v3 vector, so the technical impacts were taken at their worst level."
+            "text": "CVE-2013-4392 in libudev1@257.9-1~deb13u1: OWASP critical, score 36.75/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:4/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:9/LI:9/LAV:9/LAC:7/FD:7/RD:5/NC:5/PV:7. Impact unknown: the CVE has no CVSS v3 vector, so the technical impacts were taken at their worst level."
           },
           "locations": [
             {
@@ -2058,6 +2062,7 @@
             "owasp-score": 36.75,
             "owasp-severity": "critical",
             "owasp-vector": "SL:9/M:4/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:9/LI:9/LAV:9/LAC:7/FD:7/RD:5/NC:5/PV:7",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -2066,7 +2071,7 @@
           "ruleIndex": 23,
           "level": "error",
           "message": {
-            "text": "CVE-2021-45346 in libsqlite3-0@3.46.1-7: OWASP critical, score 39/81. No fixed version yet. Vector SL:9/M:1/O:0/S:9/ED:9/EE:3/A:9/ID:8/LC:6/LI:1/LAV:1/LAC:7/FD:7/RD:5/NC:7/PV:7."
+            "text": "CVE-2021-45346 in libsqlite3-0@3.46.1-7: OWASP critical, score 39/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:1/O:0/S:9/ED:9/EE:3/A:9/ID:8/LC:6/LI:1/LAV:1/LAC:7/FD:7/RD:5/NC:7/PV:7."
           },
           "locations": [
             {
@@ -2090,6 +2095,7 @@
             "owasp-score": 39,
             "owasp-severity": "critical",
             "owasp-vector": "SL:9/M:1/O:0/S:9/ED:9/EE:3/A:9/ID:8/LC:6/LI:1/LAV:1/LAC:7/FD:7/RD:5/NC:7/PV:7",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -2098,7 +2104,7 @@
           "ruleIndex": 41,
           "level": "error",
           "message": {
-            "text": "CVE-2025-11187 in libssl3t64@3.5.4-1~deb13u1: OWASP critical, score 47.25/81. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:3/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:7."
+            "text": "CVE-2025-11187 in libssl3t64@3.5.4-1~deb13u1: OWASP critical, score 47.25/81, scanner severity MEDIUM. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:3/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:7."
           },
           "locations": [
             {
@@ -2123,6 +2129,7 @@
             "owasp-score": 47.25,
             "owasp-severity": "critical",
             "owasp-vector": "SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:3/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:7",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         },
@@ -2131,7 +2138,7 @@
           "ruleIndex": 42,
           "level": "error",
           "message": {
-            "text": "CVE-2025-11187 in openssl@3.5.4-1~deb13u1: OWASP critical, score 47.25/81. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:3/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:7."
+            "text": "CVE-2025-11187 in openssl@3.5.4-1~deb13u1: OWASP critical, score 47.25/81, scanner severity MEDIUM. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:3/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:7."
           },
           "locations": [
             {
@@ -2156,6 +2163,7 @@
             "owasp-score": 47.25,
             "owasp-severity": "critical",
             "owasp-vector": "SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:3/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:7",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         },
@@ -2164,7 +2172,7 @@
           "ruleIndex": 43,
           "level": "error",
           "message": {
-            "text": "CVE-2025-11187 in openssl-provider-legacy@3.5.4-1~deb13u1: OWASP critical, score 47.25/81. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:3/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:7."
+            "text": "CVE-2025-11187 in openssl-provider-legacy@3.5.4-1~deb13u1: OWASP critical, score 47.25/81, scanner severity MEDIUM. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:3/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:7."
           },
           "locations": [
             {
@@ -2189,6 +2197,7 @@
             "owasp-score": 47.25,
             "owasp-severity": "critical",
             "owasp-vector": "SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:3/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:7",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         },
@@ -2197,7 +2206,7 @@
           "ruleIndex": 55,
           "level": "error",
           "message": {
-            "text": "CVE-2025-15467 in libssl3t64@3.5.4-1~deb13u1: OWASP critical, score 40.63/81. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:4/O:0/S:9/ED:9/EE:1/A:9/ID:9/LC:7/LI:7/LAV:7/LAC:7/FD:7/RD:5/NC:7/PV:7."
+            "text": "CVE-2025-15467 in libssl3t64@3.5.4-1~deb13u1: OWASP critical, score 40.63/81, scanner severity CRITICAL. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:4/O:0/S:9/ED:9/EE:1/A:9/ID:9/LC:7/LI:7/LAV:7/LAC:7/FD:7/RD:5/NC:7/PV:7."
           },
           "locations": [
             {
@@ -2222,6 +2231,7 @@
             "owasp-score": 40.63,
             "owasp-severity": "critical",
             "owasp-vector": "SL:9/M:4/O:0/S:9/ED:9/EE:1/A:9/ID:9/LC:7/LI:7/LAV:7/LAC:7/FD:7/RD:5/NC:7/PV:7",
+            "scanner-severity": "CRITICAL",
             "vens-rated": true
           }
         },
@@ -2230,7 +2240,7 @@
           "ruleIndex": 56,
           "level": "error",
           "message": {
-            "text": "CVE-2025-15467 in openssl@3.5.4-1~deb13u1: OWASP critical, score 40.63/81. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:4/O:0/S:9/ED:9/EE:1/A:9/ID:9/LC:7/LI:7/LAV:7/LAC:7/FD:7/RD:5/NC:7/PV:7."
+            "text": "CVE-2025-15467 in openssl@3.5.4-1~deb13u1: OWASP critical, score 40.63/81, scanner severity CRITICAL. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:4/O:0/S:9/ED:9/EE:1/A:9/ID:9/LC:7/LI:7/LAV:7/LAC:7/FD:7/RD:5/NC:7/PV:7."
           },
           "locations": [
             {
@@ -2255,6 +2265,7 @@
             "owasp-score": 40.63,
             "owasp-severity": "critical",
             "owasp-vector": "SL:9/M:4/O:0/S:9/ED:9/EE:1/A:9/ID:9/LC:7/LI:7/LAV:7/LAC:7/FD:7/RD:5/NC:7/PV:7",
+            "scanner-severity": "CRITICAL",
             "vens-rated": true
           }
         },
@@ -2263,7 +2274,7 @@
           "ruleIndex": 57,
           "level": "error",
           "message": {
-            "text": "CVE-2025-15467 in openssl-provider-legacy@3.5.4-1~deb13u1: OWASP critical, score 40.63/81. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:4/O:0/S:9/ED:9/EE:1/A:9/ID:9/LC:7/LI:7/LAV:7/LAC:7/FD:7/RD:5/NC:7/PV:7."
+            "text": "CVE-2025-15467 in openssl-provider-legacy@3.5.4-1~deb13u1: OWASP critical, score 40.63/81, scanner severity CRITICAL. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:4/O:0/S:9/ED:9/EE:1/A:9/ID:9/LC:7/LI:7/LAV:7/LAC:7/FD:7/RD:5/NC:7/PV:7."
           },
           "locations": [
             {
@@ -2288,6 +2299,7 @@
             "owasp-score": 40.63,
             "owasp-severity": "critical",
             "owasp-vector": "SL:9/M:4/O:0/S:9/ED:9/EE:1/A:9/ID:9/LC:7/LI:7/LAV:7/LAC:7/FD:7/RD:5/NC:7/PV:7",
+            "scanner-severity": "CRITICAL",
             "vens-rated": true
           }
         },
@@ -2296,7 +2308,7 @@
           "ruleIndex": 64,
           "level": "error",
           "message": {
-            "text": "CVE-2025-5278 in coreutils@9.7-3: OWASP critical, score 53.63/81. No fixed version yet. Vector SL:9/M:4/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:1/LAV:5/LAC:7/FD:7/RD:5/NC:7/PV:7."
+            "text": "CVE-2025-5278 in coreutils@9.7-3: OWASP critical, score 53.63/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:4/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:1/LAV:5/LAC:7/FD:7/RD:5/NC:7/PV:7."
           },
           "locations": [
             {
@@ -2320,6 +2332,7 @@
             "owasp-score": 53.63,
             "owasp-severity": "critical",
             "owasp-vector": "SL:9/M:4/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:1/LAV:5/LAC:7/FD:7/RD:5/NC:7/PV:7",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -2328,7 +2341,7 @@
           "ruleIndex": 3,
           "level": "error",
           "message": {
-            "text": "CVE-2010-4756 in libc-bin@2.41-12+deb13u1: OWASP high, score 31.88/81. No fixed version yet. Vector SL:9/M:9/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:9/LI:9/LAV:9/LAC:7/FD:7/RD:5/NC:2/PV:3. Impact unknown: the CVE has no CVSS v3 vector, so the technical impacts were taken at their worst level."
+            "text": "CVE-2010-4756 in libc-bin@2.41-12+deb13u1: OWASP high, score 31.88/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:9/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:9/LI:9/LAV:9/LAC:7/FD:7/RD:5/NC:2/PV:3. Impact unknown: the CVE has no CVSS v3 vector, so the technical impacts were taken at their worst level."
           },
           "locations": [
             {
@@ -2352,6 +2365,7 @@
             "owasp-score": 31.88,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:9/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:9/LI:9/LAV:9/LAC:7/FD:7/RD:5/NC:2/PV:3",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -2360,7 +2374,7 @@
           "ruleIndex": 4,
           "level": "error",
           "message": {
-            "text": "CVE-2010-4756 in libc6@2.41-12+deb13u1: OWASP high, score 31.88/81. No fixed version yet. Vector SL:9/M:9/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:9/LI:9/LAV:9/LAC:7/FD:7/RD:5/NC:2/PV:3. Impact unknown: the CVE has no CVSS v3 vector, so the technical impacts were taken at their worst level."
+            "text": "CVE-2010-4756 in libc6@2.41-12+deb13u1: OWASP high, score 31.88/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:9/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:9/LI:9/LAV:9/LAC:7/FD:7/RD:5/NC:2/PV:3. Impact unknown: the CVE has no CVSS v3 vector, so the technical impacts were taken at their worst level."
           },
           "locations": [
             {
@@ -2384,6 +2398,7 @@
             "owasp-score": 31.88,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:9/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:9/LI:9/LAV:9/LAC:7/FD:7/RD:5/NC:2/PV:3",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -2392,7 +2407,7 @@
           "ruleIndex": 5,
           "level": "error",
           "message": {
-            "text": "CVE-2011-3374 in apt@3.0.3: OWASP high, score 35.06/81. No fixed version yet. Vector SL:9/M:4/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:2/LI:3/LAV:1/LAC:9/FD:3/RD:4/NC:7/PV:3."
+            "text": "CVE-2011-3374 in apt@3.0.3: OWASP high, score 35.06/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:4/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:2/LI:3/LAV:1/LAC:9/FD:3/RD:4/NC:7/PV:3."
           },
           "locations": [
             {
@@ -2416,6 +2431,7 @@
             "owasp-score": 35.06,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:4/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:2/LI:3/LAV:1/LAC:9/FD:3/RD:4/NC:7/PV:3",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -2424,7 +2440,7 @@
           "ruleIndex": 6,
           "level": "error",
           "message": {
-            "text": "CVE-2011-3374 in libapt-pkg7.0@3.0.3: OWASP high, score 35.06/81. No fixed version yet. Vector SL:9/M:4/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:2/LI:3/LAV:1/LAC:9/FD:3/RD:4/NC:7/PV:3."
+            "text": "CVE-2011-3374 in libapt-pkg7.0@3.0.3: OWASP high, score 35.06/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:4/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:2/LI:3/LAV:1/LAC:9/FD:3/RD:4/NC:7/PV:3."
           },
           "locations": [
             {
@@ -2448,6 +2464,7 @@
             "owasp-score": 35.06,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:4/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:2/LI:3/LAV:1/LAC:9/FD:3/RD:4/NC:7/PV:3",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -2456,7 +2473,7 @@
           "ruleIndex": 7,
           "level": "error",
           "message": {
-            "text": "CVE-2011-4116 in perl-base@5.40.1-6: OWASP high, score 18.38/81. No fixed version yet. Vector SL:9/M:4/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:2/LI:3/LAV:1/LAC:7/FD:3/RD:4/NC:2/PV:3."
+            "text": "CVE-2011-4116 in perl-base@5.40.1-6: OWASP high, score 18.38/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:4/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:2/LI:3/LAV:1/LAC:7/FD:3/RD:4/NC:2/PV:3."
           },
           "locations": [
             {
@@ -2480,6 +2497,7 @@
             "owasp-score": 18.38,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:4/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:2/LI:3/LAV:1/LAC:7/FD:3/RD:4/NC:2/PV:3",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -2488,7 +2506,7 @@
           "ruleIndex": 10,
           "level": "error",
           "message": {
-            "text": "CVE-2017-18018 in coreutils@9.7-3: OWASP high, score 33.84/81. No fixed version yet. Vector SL:9/M:1/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:6/LI:7/LAV:5/LAC:7/FD:7/RD:5/NC:2/PV:5."
+            "text": "CVE-2017-18018 in coreutils@9.7-3: OWASP high, score 33.84/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:1/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:6/LI:7/LAV:5/LAC:7/FD:7/RD:5/NC:2/PV:5."
           },
           "locations": [
             {
@@ -2512,6 +2530,7 @@
             "owasp-score": 33.84,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:1/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:6/LI:7/LAV:5/LAC:7/FD:7/RD:5/NC:2/PV:5",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -2520,7 +2539,7 @@
           "ruleIndex": 11,
           "level": "error",
           "message": {
-            "text": "CVE-2018-20796 in libc-bin@2.41-12+deb13u1: OWASP high, score 41.25/81. No fixed version yet. Vector SL:9/M:4/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3."
+            "text": "CVE-2018-20796 in libc-bin@2.41-12+deb13u1: OWASP high, score 41.25/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:4/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3."
           },
           "locations": [
             {
@@ -2544,6 +2563,7 @@
             "owasp-score": 41.25,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:4/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -2552,7 +2572,7 @@
           "ruleIndex": 12,
           "level": "error",
           "message": {
-            "text": "CVE-2018-20796 in libc6@2.41-12+deb13u1: OWASP high, score 41.25/81. No fixed version yet. Vector SL:9/M:4/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3."
+            "text": "CVE-2018-20796 in libc6@2.41-12+deb13u1: OWASP high, score 41.25/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:4/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3."
           },
           "locations": [
             {
@@ -2576,6 +2596,7 @@
             "owasp-score": 41.25,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:4/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -2584,7 +2605,7 @@
           "ruleIndex": 13,
           "level": "error",
           "message": {
-            "text": "CVE-2019-1010022 in libc-bin@2.41-12+deb13u1: OWASP high, score 34.53/81. No fixed version yet. Vector SL:9/M:9/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:7/LI:7/LAV:7/LAC:9/FD:7/RD:5/NC:2/PV:3."
+            "text": "CVE-2019-1010022 in libc-bin@2.41-12+deb13u1: OWASP high, score 34.53/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:9/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:7/LI:7/LAV:7/LAC:9/FD:7/RD:5/NC:2/PV:3."
           },
           "locations": [
             {
@@ -2608,6 +2629,7 @@
             "owasp-score": 34.53,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:9/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:7/LI:7/LAV:7/LAC:9/FD:7/RD:5/NC:2/PV:3",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -2616,7 +2638,7 @@
           "ruleIndex": 14,
           "level": "error",
           "message": {
-            "text": "CVE-2019-1010022 in libc6@2.41-12+deb13u1: OWASP high, score 34.53/81. No fixed version yet. Vector SL:9/M:9/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:7/LI:7/LAV:7/LAC:9/FD:7/RD:5/NC:2/PV:3."
+            "text": "CVE-2019-1010022 in libc6@2.41-12+deb13u1: OWASP high, score 34.53/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:9/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:7/LI:7/LAV:7/LAC:9/FD:7/RD:5/NC:2/PV:3."
           },
           "locations": [
             {
@@ -2640,6 +2662,7 @@
             "owasp-score": 34.53,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:9/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:7/LI:7/LAV:7/LAC:9/FD:7/RD:5/NC:2/PV:3",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -2648,7 +2671,7 @@
           "ruleIndex": 15,
           "level": "error",
           "message": {
-            "text": "CVE-2019-1010023 in libc-bin@2.41-12+deb13u1: OWASP high, score 32.94/81. No fixed version yet. Vector SL:9/M:9/O:0/S:9/ED:9/EE:9/A:9/ID:8/LC:7/LI:7/LAV:7/LAC:7/FD:7/RD:5/NC:2/PV:3."
+            "text": "CVE-2019-1010023 in libc-bin@2.41-12+deb13u1: OWASP high, score 32.94/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:9/O:0/S:9/ED:9/EE:9/A:9/ID:8/LC:7/LI:7/LAV:7/LAC:7/FD:7/RD:5/NC:2/PV:3."
           },
           "locations": [
             {
@@ -2672,6 +2695,7 @@
             "owasp-score": 32.94,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:9/O:0/S:9/ED:9/EE:9/A:9/ID:8/LC:7/LI:7/LAV:7/LAC:7/FD:7/RD:5/NC:2/PV:3",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -2680,7 +2704,7 @@
           "ruleIndex": 16,
           "level": "error",
           "message": {
-            "text": "CVE-2019-1010023 in libc6@2.41-12+deb13u1: OWASP high, score 32.94/81. No fixed version yet. Vector SL:9/M:9/O:0/S:9/ED:9/EE:9/A:9/ID:8/LC:7/LI:7/LAV:7/LAC:7/FD:7/RD:5/NC:2/PV:3."
+            "text": "CVE-2019-1010023 in libc6@2.41-12+deb13u1: OWASP high, score 32.94/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:9/O:0/S:9/ED:9/EE:9/A:9/ID:8/LC:7/LI:7/LAV:7/LAC:7/FD:7/RD:5/NC:2/PV:3."
           },
           "locations": [
             {
@@ -2704,6 +2728,7 @@
             "owasp-score": 32.94,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:9/O:0/S:9/ED:9/EE:9/A:9/ID:8/LC:7/LI:7/LAV:7/LAC:7/FD:7/RD:5/NC:2/PV:3",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -2712,7 +2737,7 @@
           "ruleIndex": 19,
           "level": "error",
           "message": {
-            "text": "CVE-2019-1010025 in libc-bin@2.41-12+deb13u1: OWASP high, score 38.5/81. No fixed version yet. Vector SL:9/M:4/O:4/S:9/ED:9/EE:3/A:9/ID:9/LC:6/LI:1/LAV:1/LAC:7/FD:7/RD:5/NC:5/PV:5."
+            "text": "CVE-2019-1010025 in libc-bin@2.41-12+deb13u1: OWASP high, score 38.5/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:4/O:4/S:9/ED:9/EE:3/A:9/ID:9/LC:6/LI:1/LAV:1/LAC:7/FD:7/RD:5/NC:5/PV:5."
           },
           "locations": [
             {
@@ -2736,6 +2761,7 @@
             "owasp-score": 38.5,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:4/O:4/S:9/ED:9/EE:3/A:9/ID:9/LC:6/LI:1/LAV:1/LAC:7/FD:7/RD:5/NC:5/PV:5",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -2744,7 +2770,7 @@
           "ruleIndex": 20,
           "level": "error",
           "message": {
-            "text": "CVE-2019-1010025 in libc6@2.41-12+deb13u1: OWASP high, score 38.5/81. No fixed version yet. Vector SL:9/M:4/O:4/S:9/ED:9/EE:3/A:9/ID:9/LC:6/LI:1/LAV:1/LAC:7/FD:7/RD:5/NC:5/PV:5."
+            "text": "CVE-2019-1010025 in libc6@2.41-12+deb13u1: OWASP high, score 38.5/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:4/O:4/S:9/ED:9/EE:3/A:9/ID:9/LC:6/LI:1/LAV:1/LAC:7/FD:7/RD:5/NC:5/PV:5."
           },
           "locations": [
             {
@@ -2768,6 +2794,7 @@
             "owasp-score": 38.5,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:4/O:4/S:9/ED:9/EE:3/A:9/ID:9/LC:6/LI:1/LAV:1/LAC:7/FD:7/RD:5/NC:5/PV:5",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -2776,7 +2803,7 @@
           "ruleIndex": 21,
           "level": "error",
           "message": {
-            "text": "CVE-2019-9192 in libc-bin@2.41-12+deb13u1: OWASP high, score 28.69/81. No fixed version yet. Vector SL:9/M:1/O:0/S:9/ED:9/EE:9/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:2/PV:3."
+            "text": "CVE-2019-9192 in libc-bin@2.41-12+deb13u1: OWASP high, score 28.69/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:1/O:0/S:9/ED:9/EE:9/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:2/PV:3."
           },
           "locations": [
             {
@@ -2800,6 +2827,7 @@
             "owasp-score": 28.69,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:1/O:0/S:9/ED:9/EE:9/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:2/PV:3",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -2808,7 +2836,7 @@
           "ruleIndex": 22,
           "level": "error",
           "message": {
-            "text": "CVE-2019-9192 in libc6@2.41-12+deb13u1: OWASP high, score 28.69/81. No fixed version yet. Vector SL:9/M:1/O:0/S:9/ED:9/EE:9/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:2/PV:3."
+            "text": "CVE-2019-9192 in libc6@2.41-12+deb13u1: OWASP high, score 28.69/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:1/O:0/S:9/ED:9/EE:9/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:2/PV:3."
           },
           "locations": [
             {
@@ -2832,6 +2860,7 @@
             "owasp-score": 28.69,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:1/O:0/S:9/ED:9/EE:9/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:2/PV:3",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -2840,7 +2869,7 @@
           "ruleIndex": 24,
           "level": "error",
           "message": {
-            "text": "CVE-2022-0563 in bsdutils@1:2.41-5: OWASP high, score 42.66/81. No fixed version yet. Vector SL:9/M:9/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:7/LI:1/LAV:1/LAC:7/FD:7/RD:5/NC:2/PV:7."
+            "text": "CVE-2022-0563 in bsdutils@1:2.41-5: OWASP high, score 42.66/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:9/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:7/LI:1/LAV:1/LAC:7/FD:7/RD:5/NC:2/PV:7."
           },
           "locations": [
             {
@@ -2864,6 +2893,7 @@
             "owasp-score": 42.66,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:9/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:7/LI:1/LAV:1/LAC:7/FD:7/RD:5/NC:2/PV:7",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -2872,7 +2902,7 @@
           "ruleIndex": 25,
           "level": "error",
           "message": {
-            "text": "CVE-2022-0563 in libblkid1@2.41-5: OWASP high, score 42.66/81. No fixed version yet. Vector SL:9/M:9/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:7/LI:1/LAV:1/LAC:7/FD:7/RD:5/NC:2/PV:7."
+            "text": "CVE-2022-0563 in libblkid1@2.41-5: OWASP high, score 42.66/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:9/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:7/LI:1/LAV:1/LAC:7/FD:7/RD:5/NC:2/PV:7."
           },
           "locations": [
             {
@@ -2896,6 +2926,7 @@
             "owasp-score": 42.66,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:9/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:7/LI:1/LAV:1/LAC:7/FD:7/RD:5/NC:2/PV:7",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -2904,7 +2935,7 @@
           "ruleIndex": 26,
           "level": "error",
           "message": {
-            "text": "CVE-2022-0563 in liblastlog2-2@2.41-5: OWASP high, score 42.66/81. No fixed version yet. Vector SL:9/M:9/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:7/LI:1/LAV:1/LAC:7/FD:7/RD:5/NC:2/PV:7."
+            "text": "CVE-2022-0563 in liblastlog2-2@2.41-5: OWASP high, score 42.66/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:9/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:7/LI:1/LAV:1/LAC:7/FD:7/RD:5/NC:2/PV:7."
           },
           "locations": [
             {
@@ -2928,6 +2959,7 @@
             "owasp-score": 42.66,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:9/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:7/LI:1/LAV:1/LAC:7/FD:7/RD:5/NC:2/PV:7",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -2936,7 +2968,7 @@
           "ruleIndex": 27,
           "level": "error",
           "message": {
-            "text": "CVE-2022-0563 in libmount1@2.41-5: OWASP high, score 42.66/81. No fixed version yet. Vector SL:9/M:9/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:7/LI:1/LAV:1/LAC:7/FD:7/RD:5/NC:2/PV:7."
+            "text": "CVE-2022-0563 in libmount1@2.41-5: OWASP high, score 42.66/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:9/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:7/LI:1/LAV:1/LAC:7/FD:7/RD:5/NC:2/PV:7."
           },
           "locations": [
             {
@@ -2960,6 +2992,7 @@
             "owasp-score": 42.66,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:9/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:7/LI:1/LAV:1/LAC:7/FD:7/RD:5/NC:2/PV:7",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -2968,7 +3001,7 @@
           "ruleIndex": 28,
           "level": "error",
           "message": {
-            "text": "CVE-2022-0563 in libsmartcols1@2.41-5: OWASP high, score 42.66/81. No fixed version yet. Vector SL:9/M:9/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:7/LI:1/LAV:1/LAC:7/FD:7/RD:5/NC:2/PV:7."
+            "text": "CVE-2022-0563 in libsmartcols1@2.41-5: OWASP high, score 42.66/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:9/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:7/LI:1/LAV:1/LAC:7/FD:7/RD:5/NC:2/PV:7."
           },
           "locations": [
             {
@@ -2992,6 +3025,7 @@
             "owasp-score": 42.66,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:9/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:7/LI:1/LAV:1/LAC:7/FD:7/RD:5/NC:2/PV:7",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -3000,7 +3034,7 @@
           "ruleIndex": 29,
           "level": "error",
           "message": {
-            "text": "CVE-2022-0563 in libuuid1@2.41-5: OWASP high, score 42.66/81. No fixed version yet. Vector SL:9/M:9/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:7/LI:1/LAV:1/LAC:7/FD:7/RD:5/NC:2/PV:7."
+            "text": "CVE-2022-0563 in libuuid1@2.41-5: OWASP high, score 42.66/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:9/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:7/LI:1/LAV:1/LAC:7/FD:7/RD:5/NC:2/PV:7."
           },
           "locations": [
             {
@@ -3024,6 +3058,7 @@
             "owasp-score": 42.66,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:9/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:7/LI:1/LAV:1/LAC:7/FD:7/RD:5/NC:2/PV:7",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -3032,7 +3067,7 @@
           "ruleIndex": 30,
           "level": "error",
           "message": {
-            "text": "CVE-2022-0563 in login@1:4.16.0-2+really2.41-5: OWASP high, score 42.66/81. No fixed version yet. Vector SL:9/M:9/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:7/LI:1/LAV:1/LAC:7/FD:7/RD:5/NC:2/PV:7."
+            "text": "CVE-2022-0563 in login@1:4.16.0-2+really2.41-5: OWASP high, score 42.66/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:9/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:7/LI:1/LAV:1/LAC:7/FD:7/RD:5/NC:2/PV:7."
           },
           "locations": [
             {
@@ -3056,6 +3091,7 @@
             "owasp-score": 42.66,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:9/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:7/LI:1/LAV:1/LAC:7/FD:7/RD:5/NC:2/PV:7",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -3064,7 +3100,7 @@
           "ruleIndex": 31,
           "level": "error",
           "message": {
-            "text": "CVE-2022-0563 in mount@2.41-5: OWASP high, score 42.66/81. No fixed version yet. Vector SL:9/M:9/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:7/LI:1/LAV:1/LAC:7/FD:7/RD:5/NC:2/PV:7."
+            "text": "CVE-2022-0563 in mount@2.41-5: OWASP high, score 42.66/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:9/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:7/LI:1/LAV:1/LAC:7/FD:7/RD:5/NC:2/PV:7."
           },
           "locations": [
             {
@@ -3088,6 +3124,7 @@
             "owasp-score": 42.66,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:9/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:7/LI:1/LAV:1/LAC:7/FD:7/RD:5/NC:2/PV:7",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -3096,7 +3133,7 @@
           "ruleIndex": 32,
           "level": "error",
           "message": {
-            "text": "CVE-2022-0563 in util-linux@2.41-5: OWASP high, score 42.66/81. No fixed version yet. Vector SL:9/M:9/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:7/LI:1/LAV:1/LAC:7/FD:7/RD:5/NC:2/PV:7."
+            "text": "CVE-2022-0563 in util-linux@2.41-5: OWASP high, score 42.66/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:9/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:7/LI:1/LAV:1/LAC:7/FD:7/RD:5/NC:2/PV:7."
           },
           "locations": [
             {
@@ -3120,6 +3157,7 @@
             "owasp-score": 42.66,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:9/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:7/LI:1/LAV:1/LAC:7/FD:7/RD:5/NC:2/PV:7",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -3128,7 +3166,7 @@
           "ruleIndex": 33,
           "level": "error",
           "message": {
-            "text": "CVE-2023-31437 in libsystemd0@257.9-1~deb13u1: OWASP high, score 34/81. No fixed version yet. Vector SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:9/LC:2/LI:3/LAV:1/LAC:9/FD:3/RD:4/NC:7/PV:3."
+            "text": "CVE-2023-31437 in libsystemd0@257.9-1~deb13u1: OWASP high, score 34/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:9/LC:2/LI:3/LAV:1/LAC:9/FD:3/RD:4/NC:7/PV:3."
           },
           "locations": [
             {
@@ -3152,6 +3190,7 @@
             "owasp-score": 34,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:9/LC:2/LI:3/LAV:1/LAC:9/FD:3/RD:4/NC:7/PV:3",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -3160,7 +3199,7 @@
           "ruleIndex": 34,
           "level": "error",
           "message": {
-            "text": "CVE-2023-31437 in libudev1@257.9-1~deb13u1: OWASP high, score 34/81. No fixed version yet. Vector SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:9/LC:2/LI:3/LAV:1/LAC:9/FD:3/RD:4/NC:7/PV:3."
+            "text": "CVE-2023-31437 in libudev1@257.9-1~deb13u1: OWASP high, score 34/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:9/LC:2/LI:3/LAV:1/LAC:9/FD:3/RD:4/NC:7/PV:3."
           },
           "locations": [
             {
@@ -3184,6 +3223,7 @@
             "owasp-score": 34,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:9/LC:2/LI:3/LAV:1/LAC:9/FD:3/RD:4/NC:7/PV:3",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -3192,7 +3232,7 @@
           "ruleIndex": 35,
           "level": "error",
           "message": {
-            "text": "CVE-2023-31438 in libsystemd0@257.9-1~deb13u1: OWASP high, score 20.63/81. No fixed version yet. Vector SL:9/M:9/O:0/S:9/ED:9/EE:1/A:9/ID:9/LC:2/LI:3/LAV:1/LAC:7/FD:3/RD:4/NC:2/PV:3."
+            "text": "CVE-2023-31438 in libsystemd0@257.9-1~deb13u1: OWASP high, score 20.63/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:9/O:0/S:9/ED:9/EE:1/A:9/ID:9/LC:2/LI:3/LAV:1/LAC:7/FD:3/RD:4/NC:2/PV:3."
           },
           "locations": [
             {
@@ -3216,6 +3256,7 @@
             "owasp-score": 20.63,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:9/O:0/S:9/ED:9/EE:1/A:9/ID:9/LC:2/LI:3/LAV:1/LAC:7/FD:3/RD:4/NC:2/PV:3",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -3224,7 +3265,7 @@
           "ruleIndex": 36,
           "level": "error",
           "message": {
-            "text": "CVE-2023-31438 in libudev1@257.9-1~deb13u1: OWASP high, score 20.63/81. No fixed version yet. Vector SL:9/M:9/O:0/S:9/ED:9/EE:1/A:9/ID:9/LC:2/LI:3/LAV:1/LAC:7/FD:3/RD:4/NC:2/PV:3."
+            "text": "CVE-2023-31438 in libudev1@257.9-1~deb13u1: OWASP high, score 20.63/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:9/O:0/S:9/ED:9/EE:1/A:9/ID:9/LC:2/LI:3/LAV:1/LAC:7/FD:3/RD:4/NC:2/PV:3."
           },
           "locations": [
             {
@@ -3248,6 +3289,7 @@
             "owasp-score": 20.63,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:9/O:0/S:9/ED:9/EE:1/A:9/ID:9/LC:2/LI:3/LAV:1/LAC:7/FD:3/RD:4/NC:2/PV:3",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -3256,7 +3298,7 @@
           "ruleIndex": 37,
           "level": "error",
           "message": {
-            "text": "CVE-2023-31439 in libsystemd0@257.9-1~deb13u1: OWASP high, score 28.13/81. No fixed version yet. Vector SL:9/M:9/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:2/LI:3/LAV:1/LAC:7/FD:3/RD:4/NC:5/PV:3."
+            "text": "CVE-2023-31439 in libsystemd0@257.9-1~deb13u1: OWASP high, score 28.13/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:9/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:2/LI:3/LAV:1/LAC:7/FD:3/RD:4/NC:5/PV:3."
           },
           "locations": [
             {
@@ -3280,6 +3322,7 @@
             "owasp-score": 28.13,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:9/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:2/LI:3/LAV:1/LAC:7/FD:3/RD:4/NC:5/PV:3",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -3288,7 +3331,7 @@
           "ruleIndex": 38,
           "level": "error",
           "message": {
-            "text": "CVE-2023-31439 in libudev1@257.9-1~deb13u1: OWASP high, score 28.13/81. No fixed version yet. Vector SL:9/M:9/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:2/LI:3/LAV:1/LAC:7/FD:3/RD:4/NC:5/PV:3."
+            "text": "CVE-2023-31439 in libudev1@257.9-1~deb13u1: OWASP high, score 28.13/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:9/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:2/LI:3/LAV:1/LAC:7/FD:3/RD:4/NC:5/PV:3."
           },
           "locations": [
             {
@@ -3312,6 +3355,7 @@
             "owasp-score": 28.13,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:9/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:2/LI:3/LAV:1/LAC:7/FD:3/RD:4/NC:5/PV:3",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -3320,7 +3364,7 @@
           "ruleIndex": 39,
           "level": "error",
           "message": {
-            "text": "CVE-2024-56433 in login.defs@1:4.17.4-2: OWASP high, score 41.34/81. No fixed version yet. Vector SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:3/LAV:1/LAC:7/FD:7/RD:5/NC:2/PV:7."
+            "text": "CVE-2024-56433 in login.defs@1:4.17.4-2: OWASP high, score 41.34/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:3/LAV:1/LAC:7/FD:7/RD:5/NC:2/PV:7."
           },
           "locations": [
             {
@@ -3344,6 +3388,7 @@
             "owasp-score": 41.34,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:3/LAV:1/LAC:7/FD:7/RD:5/NC:2/PV:7",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -3352,7 +3397,7 @@
           "ruleIndex": 40,
           "level": "error",
           "message": {
-            "text": "CVE-2024-56433 in passwd@1:4.17.4-2: OWASP high, score 41.34/81. No fixed version yet. Vector SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:3/LAV:1/LAC:7/FD:7/RD:5/NC:2/PV:7."
+            "text": "CVE-2024-56433 in passwd@1:4.17.4-2: OWASP high, score 41.34/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:3/LAV:1/LAC:7/FD:7/RD:5/NC:2/PV:7."
           },
           "locations": [
             {
@@ -3376,6 +3421,7 @@
             "owasp-score": 41.34,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:3/LAV:1/LAC:7/FD:7/RD:5/NC:2/PV:7",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -3384,7 +3430,7 @@
           "ruleIndex": 44,
           "level": "error",
           "message": {
-            "text": "CVE-2025-14104 in bsdutils@1:2.41-5: OWASP high, score 39.38/81. No fixed version yet. Vector SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3."
+            "text": "CVE-2025-14104 in bsdutils@1:2.41-5: OWASP high, score 39.38/81, scanner severity MEDIUM. No fixed version yet. Vector SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3."
           },
           "locations": [
             {
@@ -3408,6 +3454,7 @@
             "owasp-score": 39.38,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         },
@@ -3416,7 +3463,7 @@
           "ruleIndex": 45,
           "level": "error",
           "message": {
-            "text": "CVE-2025-14104 in libblkid1@2.41-5: OWASP high, score 39.38/81. No fixed version yet. Vector SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3."
+            "text": "CVE-2025-14104 in libblkid1@2.41-5: OWASP high, score 39.38/81, scanner severity MEDIUM. No fixed version yet. Vector SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3."
           },
           "locations": [
             {
@@ -3440,6 +3487,7 @@
             "owasp-score": 39.38,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         },
@@ -3448,7 +3496,7 @@
           "ruleIndex": 46,
           "level": "error",
           "message": {
-            "text": "CVE-2025-14104 in liblastlog2-2@2.41-5: OWASP high, score 39.38/81. No fixed version yet. Vector SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3."
+            "text": "CVE-2025-14104 in liblastlog2-2@2.41-5: OWASP high, score 39.38/81, scanner severity MEDIUM. No fixed version yet. Vector SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3."
           },
           "locations": [
             {
@@ -3472,6 +3520,7 @@
             "owasp-score": 39.38,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         },
@@ -3480,7 +3529,7 @@
           "ruleIndex": 47,
           "level": "error",
           "message": {
-            "text": "CVE-2025-14104 in libmount1@2.41-5: OWASP high, score 39.38/81. No fixed version yet. Vector SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3."
+            "text": "CVE-2025-14104 in libmount1@2.41-5: OWASP high, score 39.38/81, scanner severity MEDIUM. No fixed version yet. Vector SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3."
           },
           "locations": [
             {
@@ -3504,6 +3553,7 @@
             "owasp-score": 39.38,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         },
@@ -3512,7 +3562,7 @@
           "ruleIndex": 48,
           "level": "error",
           "message": {
-            "text": "CVE-2025-14104 in libsmartcols1@2.41-5: OWASP high, score 39.38/81. No fixed version yet. Vector SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3."
+            "text": "CVE-2025-14104 in libsmartcols1@2.41-5: OWASP high, score 39.38/81, scanner severity MEDIUM. No fixed version yet. Vector SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3."
           },
           "locations": [
             {
@@ -3536,6 +3586,7 @@
             "owasp-score": 39.38,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         },
@@ -3544,7 +3595,7 @@
           "ruleIndex": 49,
           "level": "error",
           "message": {
-            "text": "CVE-2025-14104 in libuuid1@2.41-5: OWASP high, score 39.38/81. No fixed version yet. Vector SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3."
+            "text": "CVE-2025-14104 in libuuid1@2.41-5: OWASP high, score 39.38/81, scanner severity MEDIUM. No fixed version yet. Vector SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3."
           },
           "locations": [
             {
@@ -3568,6 +3619,7 @@
             "owasp-score": 39.38,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         },
@@ -3576,7 +3628,7 @@
           "ruleIndex": 50,
           "level": "error",
           "message": {
-            "text": "CVE-2025-14104 in login@1:4.16.0-2+really2.41-5: OWASP high, score 39.38/81. No fixed version yet. Vector SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3."
+            "text": "CVE-2025-14104 in login@1:4.16.0-2+really2.41-5: OWASP high, score 39.38/81, scanner severity MEDIUM. No fixed version yet. Vector SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3."
           },
           "locations": [
             {
@@ -3600,6 +3652,7 @@
             "owasp-score": 39.38,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         },
@@ -3608,7 +3661,7 @@
           "ruleIndex": 51,
           "level": "error",
           "message": {
-            "text": "CVE-2025-14104 in mount@2.41-5: OWASP high, score 39.38/81. No fixed version yet. Vector SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3."
+            "text": "CVE-2025-14104 in mount@2.41-5: OWASP high, score 39.38/81, scanner severity MEDIUM. No fixed version yet. Vector SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3."
           },
           "locations": [
             {
@@ -3632,6 +3685,7 @@
             "owasp-score": 39.38,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         },
@@ -3640,7 +3694,7 @@
           "ruleIndex": 52,
           "level": "error",
           "message": {
-            "text": "CVE-2025-14104 in util-linux@2.41-5: OWASP high, score 39.38/81. No fixed version yet. Vector SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3."
+            "text": "CVE-2025-14104 in util-linux@2.41-5: OWASP high, score 39.38/81, scanner severity MEDIUM. No fixed version yet. Vector SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3."
           },
           "locations": [
             {
@@ -3664,6 +3718,7 @@
             "owasp-score": 39.38,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:6/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         },
@@ -3672,7 +3727,7 @@
           "ruleIndex": 53,
           "level": "error",
           "message": {
-            "text": "CVE-2025-15281 in libc-bin@2.41-12+deb13u1: OWASP high, score 31.88/81. No fixed version yet. Vector SL:9/M:4/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:9/FD:7/RD:5/NC:2/PV:3."
+            "text": "CVE-2025-15281 in libc-bin@2.41-12+deb13u1: OWASP high, score 31.88/81, scanner severity MEDIUM. No fixed version yet. Vector SL:9/M:4/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:9/FD:7/RD:5/NC:2/PV:3."
           },
           "locations": [
             {
@@ -3696,6 +3751,7 @@
             "owasp-score": 31.88,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:4/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:9/FD:7/RD:5/NC:2/PV:3",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         },
@@ -3704,7 +3760,7 @@
           "ruleIndex": 54,
           "level": "error",
           "message": {
-            "text": "CVE-2025-15281 in libc6@2.41-12+deb13u1: OWASP high, score 31.88/81. No fixed version yet. Vector SL:9/M:4/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:9/FD:7/RD:5/NC:2/PV:3."
+            "text": "CVE-2025-15281 in libc6@2.41-12+deb13u1: OWASP high, score 31.88/81, scanner severity MEDIUM. No fixed version yet. Vector SL:9/M:4/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:9/FD:7/RD:5/NC:2/PV:3."
           },
           "locations": [
             {
@@ -3728,6 +3784,7 @@
             "owasp-score": 31.88,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:4/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:9/FD:7/RD:5/NC:2/PV:3",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         },
@@ -3736,7 +3793,7 @@
           "ruleIndex": 58,
           "level": "error",
           "message": {
-            "text": "CVE-2025-15468 in libssl3t64@3.5.4-1~deb13u1: OWASP high, score 44.38/81. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:9/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3."
+            "text": "CVE-2025-15468 in libssl3t64@3.5.4-1~deb13u1: OWASP high, score 44.38/81, scanner severity MEDIUM. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:9/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3."
           },
           "locations": [
             {
@@ -3761,6 +3818,7 @@
             "owasp-score": 44.38,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:9/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         },
@@ -3769,7 +3827,7 @@
           "ruleIndex": 59,
           "level": "error",
           "message": {
-            "text": "CVE-2025-15468 in openssl@3.5.4-1~deb13u1: OWASP high, score 44.38/81. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:9/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3."
+            "text": "CVE-2025-15468 in openssl@3.5.4-1~deb13u1: OWASP high, score 44.38/81, scanner severity MEDIUM. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:9/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3."
           },
           "locations": [
             {
@@ -3794,6 +3852,7 @@
             "owasp-score": 44.38,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:9/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         },
@@ -3802,7 +3861,7 @@
           "ruleIndex": 60,
           "level": "error",
           "message": {
-            "text": "CVE-2025-15468 in openssl-provider-legacy@3.5.4-1~deb13u1: OWASP high, score 44.38/81. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:9/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3."
+            "text": "CVE-2025-15468 in openssl-provider-legacy@3.5.4-1~deb13u1: OWASP high, score 44.38/81, scanner severity MEDIUM. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:9/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3."
           },
           "locations": [
             {
@@ -3827,6 +3886,7 @@
             "owasp-score": 44.38,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:9/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         },
@@ -3835,7 +3895,7 @@
           "ruleIndex": 61,
           "level": "error",
           "message": {
-            "text": "CVE-2025-15469 in libssl3t64@3.5.4-1~deb13u1: OWASP high, score 44.69/81. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:9/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:2/LI:7/LAV:1/LAC:7/FD:7/RD:5/NC:7/PV:3."
+            "text": "CVE-2025-15469 in libssl3t64@3.5.4-1~deb13u1: OWASP high, score 44.69/81, scanner severity MEDIUM. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:9/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:2/LI:7/LAV:1/LAC:7/FD:7/RD:5/NC:7/PV:3."
           },
           "locations": [
             {
@@ -3860,6 +3920,7 @@
             "owasp-score": 44.69,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:9/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:2/LI:7/LAV:1/LAC:7/FD:7/RD:5/NC:7/PV:3",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         },
@@ -3868,7 +3929,7 @@
           "ruleIndex": 62,
           "level": "error",
           "message": {
-            "text": "CVE-2025-15469 in openssl@3.5.4-1~deb13u1: OWASP high, score 44.69/81. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:9/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:2/LI:7/LAV:1/LAC:7/FD:7/RD:5/NC:7/PV:3."
+            "text": "CVE-2025-15469 in openssl@3.5.4-1~deb13u1: OWASP high, score 44.69/81, scanner severity MEDIUM. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:9/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:2/LI:7/LAV:1/LAC:7/FD:7/RD:5/NC:7/PV:3."
           },
           "locations": [
             {
@@ -3893,6 +3954,7 @@
             "owasp-score": 44.69,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:9/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:2/LI:7/LAV:1/LAC:7/FD:7/RD:5/NC:7/PV:3",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         },
@@ -3901,7 +3963,7 @@
           "ruleIndex": 63,
           "level": "error",
           "message": {
-            "text": "CVE-2025-15469 in openssl-provider-legacy@3.5.4-1~deb13u1: OWASP high, score 44.69/81. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:9/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:2/LI:7/LAV:1/LAC:7/FD:7/RD:5/NC:7/PV:3."
+            "text": "CVE-2025-15469 in openssl-provider-legacy@3.5.4-1~deb13u1: OWASP high, score 44.69/81, scanner severity MEDIUM. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:9/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:2/LI:7/LAV:1/LAC:7/FD:7/RD:5/NC:7/PV:3."
           },
           "locations": [
             {
@@ -3926,6 +3988,7 @@
             "owasp-score": 44.69,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:9/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:2/LI:7/LAV:1/LAC:7/FD:7/RD:5/NC:7/PV:3",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         },
@@ -3934,7 +3997,7 @@
           "ruleIndex": 65,
           "level": "error",
           "message": {
-            "text": "CVE-2025-6141 in libncursesw6@6.5+20250216-2: OWASP high, score 24.38/81. No fixed version yet. Vector SL:9/M:1/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:2/LI:1/LAV:5/LAC:9/FD:3/RD:4/NC:5/PV:3."
+            "text": "CVE-2025-6141 in libncursesw6@6.5+20250216-2: OWASP high, score 24.38/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:1/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:2/LI:1/LAV:5/LAC:9/FD:3/RD:4/NC:5/PV:3."
           },
           "locations": [
             {
@@ -3958,6 +4021,7 @@
             "owasp-score": 24.38,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:1/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:2/LI:1/LAV:5/LAC:9/FD:3/RD:4/NC:5/PV:3",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -3966,7 +4030,7 @@
           "ruleIndex": 66,
           "level": "error",
           "message": {
-            "text": "CVE-2025-6141 in libtinfo6@6.5+20250216-2: OWASP high, score 24.38/81. No fixed version yet. Vector SL:9/M:1/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:2/LI:1/LAV:5/LAC:9/FD:3/RD:4/NC:5/PV:3."
+            "text": "CVE-2025-6141 in libtinfo6@6.5+20250216-2: OWASP high, score 24.38/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:1/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:2/LI:1/LAV:5/LAC:9/FD:3/RD:4/NC:5/PV:3."
           },
           "locations": [
             {
@@ -3990,6 +4054,7 @@
             "owasp-score": 24.38,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:1/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:2/LI:1/LAV:5/LAC:9/FD:3/RD:4/NC:5/PV:3",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -3998,7 +4063,7 @@
           "ruleIndex": 67,
           "level": "error",
           "message": {
-            "text": "CVE-2025-6141 in ncurses-base@6.5+20250216-2: OWASP high, score 24.38/81. No fixed version yet. Vector SL:9/M:1/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:2/LI:1/LAV:5/LAC:9/FD:3/RD:4/NC:5/PV:3."
+            "text": "CVE-2025-6141 in ncurses-base@6.5+20250216-2: OWASP high, score 24.38/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:1/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:2/LI:1/LAV:5/LAC:9/FD:3/RD:4/NC:5/PV:3."
           },
           "locations": [
             {
@@ -4022,6 +4087,7 @@
             "owasp-score": 24.38,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:1/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:2/LI:1/LAV:5/LAC:9/FD:3/RD:4/NC:5/PV:3",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -4030,7 +4096,7 @@
           "ruleIndex": 68,
           "level": "error",
           "message": {
-            "text": "CVE-2025-6141 in ncurses-bin@6.5+20250216-2: OWASP high, score 24.38/81. No fixed version yet. Vector SL:9/M:1/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:2/LI:1/LAV:5/LAC:9/FD:3/RD:4/NC:5/PV:3."
+            "text": "CVE-2025-6141 in ncurses-bin@6.5+20250216-2: OWASP high, score 24.38/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:1/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:2/LI:1/LAV:5/LAC:9/FD:3/RD:4/NC:5/PV:3."
           },
           "locations": [
             {
@@ -4054,6 +4120,7 @@
             "owasp-score": 24.38,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:1/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:2/LI:1/LAV:5/LAC:9/FD:3/RD:4/NC:5/PV:3",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -4062,7 +4129,7 @@
           "ruleIndex": 69,
           "level": "error",
           "message": {
-            "text": "CVE-2025-66199 in libssl3t64@3.5.4-1~deb13u1: OWASP high, score 30.63/81. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:4/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3."
+            "text": "CVE-2025-66199 in libssl3t64@3.5.4-1~deb13u1: OWASP high, score 30.63/81, scanner severity MEDIUM. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:4/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3."
           },
           "locations": [
             {
@@ -4087,6 +4154,7 @@
             "owasp-score": 30.63,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:4/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         },
@@ -4095,7 +4163,7 @@
           "ruleIndex": 70,
           "level": "error",
           "message": {
-            "text": "CVE-2025-66199 in openssl@3.5.4-1~deb13u1: OWASP high, score 30.63/81. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:4/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3."
+            "text": "CVE-2025-66199 in openssl@3.5.4-1~deb13u1: OWASP high, score 30.63/81, scanner severity MEDIUM. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:4/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3."
           },
           "locations": [
             {
@@ -4120,6 +4188,7 @@
             "owasp-score": 30.63,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:4/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         },
@@ -4128,7 +4197,7 @@
           "ruleIndex": 71,
           "level": "error",
           "message": {
-            "text": "CVE-2025-66199 in openssl-provider-legacy@3.5.4-1~deb13u1: OWASP high, score 30.63/81. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:4/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3."
+            "text": "CVE-2025-66199 in openssl-provider-legacy@3.5.4-1~deb13u1: OWASP high, score 30.63/81, scanner severity MEDIUM. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:4/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3."
           },
           "locations": [
             {
@@ -4153,6 +4222,7 @@
             "owasp-score": 30.63,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:4/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         },
@@ -4161,7 +4231,7 @@
           "ruleIndex": 72,
           "level": "error",
           "message": {
-            "text": "CVE-2025-68160 in libssl3t64@3.5.4-1~deb13u1: OWASP high, score 30.28/81. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:1/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:2/PV:3."
+            "text": "CVE-2025-68160 in libssl3t64@3.5.4-1~deb13u1: OWASP high, score 30.28/81, scanner severity MEDIUM. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:1/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:2/PV:3."
           },
           "locations": [
             {
@@ -4186,6 +4256,7 @@
             "owasp-score": 30.28,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:1/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:2/PV:3",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         },
@@ -4194,7 +4265,7 @@
           "ruleIndex": 73,
           "level": "error",
           "message": {
-            "text": "CVE-2025-68160 in openssl@3.5.4-1~deb13u1: OWASP high, score 30.28/81. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:1/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:2/PV:3."
+            "text": "CVE-2025-68160 in openssl@3.5.4-1~deb13u1: OWASP high, score 30.28/81, scanner severity MEDIUM. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:1/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:2/PV:3."
           },
           "locations": [
             {
@@ -4219,6 +4290,7 @@
             "owasp-score": 30.28,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:1/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:2/PV:3",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         },
@@ -4227,7 +4299,7 @@
           "ruleIndex": 74,
           "level": "error",
           "message": {
-            "text": "CVE-2025-68160 in openssl-provider-legacy@3.5.4-1~deb13u1: OWASP high, score 30.28/81. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:1/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:2/PV:3."
+            "text": "CVE-2025-68160 in openssl-provider-legacy@3.5.4-1~deb13u1: OWASP high, score 30.28/81, scanner severity MEDIUM. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:1/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:2/PV:3."
           },
           "locations": [
             {
@@ -4252,6 +4324,7 @@
             "owasp-score": 30.28,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:1/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:2/PV:3",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         },
@@ -4260,7 +4333,7 @@
           "ruleIndex": 75,
           "level": "error",
           "message": {
-            "text": "CVE-2025-69418 in libssl3t64@3.5.4-1~deb13u1: OWASP high, score 37.81/81. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:4/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:6/LI:3/LAV:1/LAC:7/FD:7/RD:5/NC:7/PV:3."
+            "text": "CVE-2025-69418 in libssl3t64@3.5.4-1~deb13u1: OWASP high, score 37.81/81, scanner severity MEDIUM. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:4/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:6/LI:3/LAV:1/LAC:7/FD:7/RD:5/NC:7/PV:3."
           },
           "locations": [
             {
@@ -4285,6 +4358,7 @@
             "owasp-score": 37.81,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:4/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:6/LI:3/LAV:1/LAC:7/FD:7/RD:5/NC:7/PV:3",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         },
@@ -4293,7 +4367,7 @@
           "ruleIndex": 76,
           "level": "error",
           "message": {
-            "text": "CVE-2025-69418 in openssl@3.5.4-1~deb13u1: OWASP high, score 37.81/81. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:4/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:6/LI:3/LAV:1/LAC:7/FD:7/RD:5/NC:7/PV:3."
+            "text": "CVE-2025-69418 in openssl@3.5.4-1~deb13u1: OWASP high, score 37.81/81, scanner severity MEDIUM. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:4/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:6/LI:3/LAV:1/LAC:7/FD:7/RD:5/NC:7/PV:3."
           },
           "locations": [
             {
@@ -4318,6 +4392,7 @@
             "owasp-score": 37.81,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:4/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:6/LI:3/LAV:1/LAC:7/FD:7/RD:5/NC:7/PV:3",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         },
@@ -4326,7 +4401,7 @@
           "ruleIndex": 77,
           "level": "error",
           "message": {
-            "text": "CVE-2025-69418 in openssl-provider-legacy@3.5.4-1~deb13u1: OWASP high, score 37.81/81. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:4/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:6/LI:3/LAV:1/LAC:7/FD:7/RD:5/NC:7/PV:3."
+            "text": "CVE-2025-69418 in openssl-provider-legacy@3.5.4-1~deb13u1: OWASP high, score 37.81/81, scanner severity MEDIUM. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:4/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:6/LI:3/LAV:1/LAC:7/FD:7/RD:5/NC:7/PV:3."
           },
           "locations": [
             {
@@ -4351,6 +4426,7 @@
             "owasp-score": 37.81,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:4/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:6/LI:3/LAV:1/LAC:7/FD:7/RD:5/NC:7/PV:3",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         },
@@ -4359,7 +4435,7 @@
           "ruleIndex": 78,
           "level": "error",
           "message": {
-            "text": "CVE-2025-69419 in libssl3t64@3.5.4-1~deb13u1: OWASP high, score 28.69/81. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:9/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:7/LI:7/LAV:1/LAC:7/FD:7/RD:5/NC:2/PV:3."
+            "text": "CVE-2025-69419 in libssl3t64@3.5.4-1~deb13u1: OWASP high, score 28.69/81, scanner severity HIGH. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:9/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:7/LI:7/LAV:1/LAC:7/FD:7/RD:5/NC:2/PV:3."
           },
           "locations": [
             {
@@ -4384,6 +4460,7 @@
             "owasp-score": 28.69,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:9/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:7/LI:7/LAV:1/LAC:7/FD:7/RD:5/NC:2/PV:3",
+            "scanner-severity": "HIGH",
             "vens-rated": true
           }
         },
@@ -4392,7 +4469,7 @@
           "ruleIndex": 79,
           "level": "error",
           "message": {
-            "text": "CVE-2025-69419 in openssl@3.5.4-1~deb13u1: OWASP high, score 28.69/81. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:9/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:7/LI:7/LAV:1/LAC:7/FD:7/RD:5/NC:2/PV:3."
+            "text": "CVE-2025-69419 in openssl@3.5.4-1~deb13u1: OWASP high, score 28.69/81, scanner severity HIGH. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:9/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:7/LI:7/LAV:1/LAC:7/FD:7/RD:5/NC:2/PV:3."
           },
           "locations": [
             {
@@ -4417,6 +4494,7 @@
             "owasp-score": 28.69,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:9/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:7/LI:7/LAV:1/LAC:7/FD:7/RD:5/NC:2/PV:3",
+            "scanner-severity": "HIGH",
             "vens-rated": true
           }
         },
@@ -4425,7 +4503,7 @@
           "ruleIndex": 80,
           "level": "error",
           "message": {
-            "text": "CVE-2025-69419 in openssl-provider-legacy@3.5.4-1~deb13u1: OWASP high, score 28.69/81. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:9/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:7/LI:7/LAV:1/LAC:7/FD:7/RD:5/NC:2/PV:3."
+            "text": "CVE-2025-69419 in openssl-provider-legacy@3.5.4-1~deb13u1: OWASP high, score 28.69/81, scanner severity HIGH. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:9/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:7/LI:7/LAV:1/LAC:7/FD:7/RD:5/NC:2/PV:3."
           },
           "locations": [
             {
@@ -4450,6 +4528,7 @@
             "owasp-score": 28.69,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:9/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:7/LI:7/LAV:1/LAC:7/FD:7/RD:5/NC:2/PV:3",
+            "scanner-severity": "HIGH",
             "vens-rated": true
           }
         },
@@ -4458,7 +4537,7 @@
           "ruleIndex": 84,
           "level": "error",
           "message": {
-            "text": "CVE-2025-69421 in libssl3t64@3.5.4-1~deb13u1: OWASP high, score 32.5/81. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:1/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:9/FD:7/RD:5/NC:5/PV:3."
+            "text": "CVE-2025-69421 in libssl3t64@3.5.4-1~deb13u1: OWASP high, score 32.5/81, scanner severity MEDIUM. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:1/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:9/FD:7/RD:5/NC:5/PV:3."
           },
           "locations": [
             {
@@ -4483,6 +4562,7 @@
             "owasp-score": 32.5,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:1/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:9/FD:7/RD:5/NC:5/PV:3",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         },
@@ -4491,7 +4571,7 @@
           "ruleIndex": 85,
           "level": "error",
           "message": {
-            "text": "CVE-2025-69421 in openssl@3.5.4-1~deb13u1: OWASP high, score 32.5/81. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:1/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:9/FD:7/RD:5/NC:5/PV:3."
+            "text": "CVE-2025-69421 in openssl@3.5.4-1~deb13u1: OWASP high, score 32.5/81, scanner severity MEDIUM. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:1/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:9/FD:7/RD:5/NC:5/PV:3."
           },
           "locations": [
             {
@@ -4516,6 +4596,7 @@
             "owasp-score": 32.5,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:1/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:9/FD:7/RD:5/NC:5/PV:3",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         },
@@ -4524,7 +4605,7 @@
           "ruleIndex": 86,
           "level": "error",
           "message": {
-            "text": "CVE-2025-69421 in openssl-provider-legacy@3.5.4-1~deb13u1: OWASP high, score 32.5/81. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:1/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:9/FD:7/RD:5/NC:5/PV:3."
+            "text": "CVE-2025-69421 in openssl-provider-legacy@3.5.4-1~deb13u1: OWASP high, score 32.5/81, scanner severity MEDIUM. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:1/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:9/FD:7/RD:5/NC:5/PV:3."
           },
           "locations": [
             {
@@ -4549,6 +4630,7 @@
             "owasp-score": 32.5,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:1/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:9/FD:7/RD:5/NC:5/PV:3",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         },
@@ -4557,7 +4639,7 @@
           "ruleIndex": 87,
           "level": "error",
           "message": {
-            "text": "CVE-2025-7709 in libsqlite3-0@3.46.1-7: OWASP high, score 34.5/81. No fixed version yet. Vector SL:9/M:1/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:9/LI:9/LAV:9/LAC:7/FD:7/RD:5/NC:5/PV:7. Impact unknown: the CVE has no CVSS v3 vector, so the technical impacts were taken at their worst level."
+            "text": "CVE-2025-7709 in libsqlite3-0@3.46.1-7: OWASP high, score 34.5/81, scanner severity MEDIUM. No fixed version yet. Vector SL:9/M:1/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:9/LI:9/LAV:9/LAC:7/FD:7/RD:5/NC:5/PV:7. Impact unknown: the CVE has no CVSS v3 vector, so the technical impacts were taken at their worst level."
           },
           "locations": [
             {
@@ -4581,6 +4663,7 @@
             "owasp-score": 34.5,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:1/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:9/LI:9/LAV:9/LAC:7/FD:7/RD:5/NC:5/PV:7",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         },
@@ -4589,7 +4672,7 @@
           "ruleIndex": 89,
           "level": "error",
           "message": {
-            "text": "CVE-2026-0861 in libc-bin@2.41-12+deb13u1: OWASP high, score 36.09/81. No fixed version yet. Vector SL:9/M:4/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:7/LI:7/LAV:7/LAC:9/FD:7/RD:5/NC:2/PV:7."
+            "text": "CVE-2026-0861 in libc-bin@2.41-12+deb13u1: OWASP high, score 36.09/81, scanner severity HIGH. No fixed version yet. Vector SL:9/M:4/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:7/LI:7/LAV:7/LAC:9/FD:7/RD:5/NC:2/PV:7."
           },
           "locations": [
             {
@@ -4613,6 +4696,7 @@
             "owasp-score": 36.09,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:4/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:7/LI:7/LAV:7/LAC:9/FD:7/RD:5/NC:2/PV:7",
+            "scanner-severity": "HIGH",
             "vens-rated": true
           }
         },
@@ -4621,7 +4705,7 @@
           "ruleIndex": 90,
           "level": "error",
           "message": {
-            "text": "CVE-2026-0861 in libc6@2.41-12+deb13u1: OWASP high, score 36.09/81. No fixed version yet. Vector SL:9/M:4/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:7/LI:7/LAV:7/LAC:9/FD:7/RD:5/NC:2/PV:7."
+            "text": "CVE-2026-0861 in libc6@2.41-12+deb13u1: OWASP high, score 36.09/81, scanner severity HIGH. No fixed version yet. Vector SL:9/M:4/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:7/LI:7/LAV:7/LAC:9/FD:7/RD:5/NC:2/PV:7."
           },
           "locations": [
             {
@@ -4645,6 +4729,7 @@
             "owasp-score": 36.09,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:4/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:7/LI:7/LAV:7/LAC:9/FD:7/RD:5/NC:2/PV:7",
+            "scanner-severity": "HIGH",
             "vens-rated": true
           }
         },
@@ -4653,7 +4738,7 @@
           "ruleIndex": 91,
           "level": "error",
           "message": {
-            "text": "CVE-2026-0915 in libc-bin@2.41-12+deb13u1: OWASP high, score 32.5/81. No fixed version yet. Vector SL:9/M:1/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:6/LI:1/LAV:1/LAC:9/FD:7/RD:5/NC:5/PV:3."
+            "text": "CVE-2026-0915 in libc-bin@2.41-12+deb13u1: OWASP high, score 32.5/81, scanner severity MEDIUM. No fixed version yet. Vector SL:9/M:1/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:6/LI:1/LAV:1/LAC:9/FD:7/RD:5/NC:5/PV:3."
           },
           "locations": [
             {
@@ -4677,6 +4762,7 @@
             "owasp-score": 32.5,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:1/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:6/LI:1/LAV:1/LAC:9/FD:7/RD:5/NC:5/PV:3",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         },
@@ -4685,7 +4771,7 @@
           "ruleIndex": 92,
           "level": "error",
           "message": {
-            "text": "CVE-2026-0915 in libc6@2.41-12+deb13u1: OWASP high, score 32.5/81. No fixed version yet. Vector SL:9/M:1/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:6/LI:1/LAV:1/LAC:9/FD:7/RD:5/NC:5/PV:3."
+            "text": "CVE-2026-0915 in libc6@2.41-12+deb13u1: OWASP high, score 32.5/81, scanner severity MEDIUM. No fixed version yet. Vector SL:9/M:1/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:6/LI:1/LAV:1/LAC:9/FD:7/RD:5/NC:5/PV:3."
           },
           "locations": [
             {
@@ -4709,6 +4795,7 @@
             "owasp-score": 32.5,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:1/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:6/LI:1/LAV:1/LAC:9/FD:7/RD:5/NC:5/PV:3",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         },
@@ -4717,7 +4804,7 @@
           "ruleIndex": 93,
           "level": "error",
           "message": {
-            "text": "CVE-2026-22795 in libssl3t64@3.5.4-1~deb13u1: OWASP high, score 34.38/81. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:4/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3."
+            "text": "CVE-2026-22795 in libssl3t64@3.5.4-1~deb13u1: OWASP high, score 34.38/81, scanner severity MEDIUM. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:4/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3."
           },
           "locations": [
             {
@@ -4742,6 +4829,7 @@
             "owasp-score": 34.38,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:4/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         },
@@ -4750,7 +4838,7 @@
           "ruleIndex": 94,
           "level": "error",
           "message": {
-            "text": "CVE-2026-22795 in openssl@3.5.4-1~deb13u1: OWASP high, score 34.38/81. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:4/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3."
+            "text": "CVE-2026-22795 in openssl@3.5.4-1~deb13u1: OWASP high, score 34.38/81, scanner severity MEDIUM. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:4/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3."
           },
           "locations": [
             {
@@ -4775,6 +4863,7 @@
             "owasp-score": 34.38,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:4/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         },
@@ -4783,7 +4872,7 @@
           "ruleIndex": 95,
           "level": "error",
           "message": {
-            "text": "CVE-2026-22795 in openssl-provider-legacy@3.5.4-1~deb13u1: OWASP high, score 34.38/81. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:4/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3."
+            "text": "CVE-2026-22795 in openssl-provider-legacy@3.5.4-1~deb13u1: OWASP high, score 34.38/81, scanner severity MEDIUM. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:4/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3."
           },
           "locations": [
             {
@@ -4808,6 +4897,7 @@
             "owasp-score": 34.38,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:4/O:4/S:9/ED:9/EE:3/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         },
@@ -4816,7 +4906,7 @@
           "ruleIndex": 96,
           "level": "error",
           "message": {
-            "text": "CVE-2026-22796 in libssl3t64@3.5.4-1~deb13u1: OWASP high, score 35.63/81. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:1/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:9/FD:7/RD:5/NC:5/PV:3."
+            "text": "CVE-2026-22796 in libssl3t64@3.5.4-1~deb13u1: OWASP high, score 35.63/81, scanner severity MEDIUM. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:1/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:9/FD:7/RD:5/NC:5/PV:3."
           },
           "locations": [
             {
@@ -4841,6 +4931,7 @@
             "owasp-score": 35.63,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:1/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:9/FD:7/RD:5/NC:5/PV:3",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         },
@@ -4849,7 +4940,7 @@
           "ruleIndex": 97,
           "level": "error",
           "message": {
-            "text": "CVE-2026-22796 in openssl@3.5.4-1~deb13u1: OWASP high, score 35.63/81. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:1/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:9/FD:7/RD:5/NC:5/PV:3."
+            "text": "CVE-2026-22796 in openssl@3.5.4-1~deb13u1: OWASP high, score 35.63/81, scanner severity MEDIUM. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:1/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:9/FD:7/RD:5/NC:5/PV:3."
           },
           "locations": [
             {
@@ -4874,6 +4965,7 @@
             "owasp-score": 35.63,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:1/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:9/FD:7/RD:5/NC:5/PV:3",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         },
@@ -4882,7 +4974,7 @@
           "ruleIndex": 98,
           "level": "error",
           "message": {
-            "text": "CVE-2026-22796 in openssl-provider-legacy@3.5.4-1~deb13u1: OWASP high, score 35.63/81. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:1/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:9/FD:7/RD:5/NC:5/PV:3."
+            "text": "CVE-2026-22796 in openssl-provider-legacy@3.5.4-1~deb13u1: OWASP high, score 35.63/81, scanner severity MEDIUM. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:1/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:9/FD:7/RD:5/NC:5/PV:3."
           },
           "locations": [
             {
@@ -4907,6 +4999,7 @@
             "owasp-score": 35.63,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:1/O:7/S:9/ED:9/EE:5/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:9/FD:7/RD:5/NC:5/PV:3",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         },
@@ -4915,7 +5008,7 @@
           "ruleIndex": 99,
           "level": "error",
           "message": {
-            "text": "CVE-2026-23949 in jaraco.context@5.3.0: OWASP high, score 33.47/81. Fixed in 6.1.0. Vector SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:7/LI:1/LAV:1/LAC:9/FD:7/RD:5/NC:2/PV:3."
+            "text": "CVE-2026-23949 in jaraco.context@5.3.0: OWASP high, score 33.47/81, scanner severity HIGH. Fixed in 6.1.0. Vector SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:7/LI:1/LAV:1/LAC:9/FD:7/RD:5/NC:2/PV:3."
           },
           "locations": [
             {
@@ -4941,6 +5034,7 @@
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:1/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:7/LI:1/LAV:1/LAC:9/FD:7/RD:5/NC:2/PV:3",
             "path": "usr/local/lib/python3.11/site-packages/setuptools/_vendor/jaraco.context-5.3.0.dist-info/METADATA",
+            "scanner-severity": "HIGH",
             "vens-rated": true
           }
         },
@@ -4949,7 +5043,7 @@
           "ruleIndex": 100,
           "level": "error",
           "message": {
-            "text": "CVE-2026-24049 in wheel@0.45.1: OWASP high, score 41.25/81. Fixed in 0.46.2. Vector SL:9/M:4/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:2/LI:7/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3."
+            "text": "CVE-2026-24049 in wheel@0.45.1: OWASP high, score 41.25/81, scanner severity HIGH. Fixed in 0.46.2. Vector SL:9/M:4/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:2/LI:7/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3."
           },
           "locations": [
             {
@@ -4975,6 +5069,7 @@
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:4/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:2/LI:7/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3",
             "path": "usr/local/lib/python3.11/site-packages/setuptools/_vendor/wheel-0.45.1.dist-info/METADATA",
+            "scanner-severity": "HIGH",
             "vens-rated": true
           }
         },
@@ -4983,7 +5078,7 @@
           "ruleIndex": 100,
           "level": "error",
           "message": {
-            "text": "CVE-2026-24049 in wheel@0.45.1: OWASP high, score 41.25/81. Fixed in 0.46.2. Vector SL:9/M:4/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:2/LI:7/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3."
+            "text": "CVE-2026-24049 in wheel@0.45.1: OWASP high, score 41.25/81, scanner severity HIGH. Fixed in 0.46.2. Vector SL:9/M:4/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:2/LI:7/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3."
           },
           "locations": [
             {
@@ -5009,6 +5104,7 @@
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:4/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:2/LI:7/LAV:7/LAC:7/FD:7/RD:5/NC:5/PV:3",
             "path": "usr/local/lib/python3.11/site-packages/wheel-0.45.1.dist-info/METADATA",
+            "scanner-severity": "HIGH",
             "vens-rated": true
           }
         },
@@ -5017,7 +5113,7 @@
           "ruleIndex": 101,
           "level": "error",
           "message": {
-            "text": "TEMP-0290435-0B57B5 in tar@1.35+dfsg-3.1: OWASP high, score 49.5/81. No fixed version yet. Vector SL:9/M:9/O:9/S:9/ED:9/EE:9/A:9/ID:9/LC:9/LI:9/LAV:9/LAC:9/FD:7/RD:5/NC:7/PV:3. Impact unknown: the CVE has no CVSS v3 vector, so the technical impacts were taken at their worst level."
+            "text": "TEMP-0290435-0B57B5 in tar@1.35+dfsg-3.1: OWASP high, score 49.5/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:9/O:9/S:9/ED:9/EE:9/A:9/ID:9/LC:9/LI:9/LAV:9/LAC:9/FD:7/RD:5/NC:7/PV:3. Impact unknown: the CVE has no CVSS v3 vector, so the technical impacts were taken at their worst level."
           },
           "locations": [
             {
@@ -5041,6 +5137,7 @@
             "owasp-score": 49.5,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:9/O:9/S:9/ED:9/EE:9/A:9/ID:9/LC:9/LI:9/LAV:9/LAC:9/FD:7/RD:5/NC:7/PV:3",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -5049,7 +5146,7 @@
           "ruleIndex": 102,
           "level": "error",
           "message": {
-            "text": "TEMP-0517018-A83CE6 in sysvinit-utils@3.14-4: OWASP high, score 46.59/81. No fixed version yet. Vector SL:9/M:9/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:9/LI:9/LAV:9/LAC:9/FD:7/RD:5/NC:2/PV:7. Impact unknown: the CVE has no CVSS v3 vector, so the technical impacts were taken at their worst level."
+            "text": "TEMP-0517018-A83CE6 in sysvinit-utils@3.14-4: OWASP high, score 46.59/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:9/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:9/LI:9/LAV:9/LAC:9/FD:7/RD:5/NC:2/PV:7. Impact unknown: the CVE has no CVSS v3 vector, so the technical impacts were taken at their worst level."
           },
           "locations": [
             {
@@ -5073,6 +5170,7 @@
             "owasp-score": 46.59,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:9/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:9/LI:9/LAV:9/LAC:9/FD:7/RD:5/NC:2/PV:7",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -5081,7 +5179,7 @@
           "ruleIndex": 103,
           "level": "error",
           "message": {
-            "text": "TEMP-0628843-DBAD28 in login.defs@1:4.17.4-2: OWASP high, score 44.38/81. No fixed version yet. Vector SL:9/M:9/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:9/LI:9/LAV:9/LAC:7/FD:7/RD:5/NC:5/PV:3. Impact unknown: the CVE has no CVSS v3 vector, so the technical impacts were taken at their worst level."
+            "text": "TEMP-0628843-DBAD28 in login.defs@1:4.17.4-2: OWASP high, score 44.38/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:9/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:9/LI:9/LAV:9/LAC:7/FD:7/RD:5/NC:5/PV:3. Impact unknown: the CVE has no CVSS v3 vector, so the technical impacts were taken at their worst level."
           },
           "locations": [
             {
@@ -5105,6 +5203,7 @@
             "owasp-score": 44.38,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:9/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:9/LI:9/LAV:9/LAC:7/FD:7/RD:5/NC:5/PV:3",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -5113,7 +5212,7 @@
           "ruleIndex": 104,
           "level": "error",
           "message": {
-            "text": "TEMP-0628843-DBAD28 in passwd@1:4.17.4-2: OWASP high, score 44.38/81. No fixed version yet. Vector SL:9/M:9/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:9/LI:9/LAV:9/LAC:7/FD:7/RD:5/NC:5/PV:3. Impact unknown: the CVE has no CVSS v3 vector, so the technical impacts were taken at their worst level."
+            "text": "TEMP-0628843-DBAD28 in passwd@1:4.17.4-2: OWASP high, score 44.38/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:9/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:9/LI:9/LAV:9/LAC:7/FD:7/RD:5/NC:5/PV:3. Impact unknown: the CVE has no CVSS v3 vector, so the technical impacts were taken at their worst level."
           },
           "locations": [
             {
@@ -5137,6 +5236,7 @@
             "owasp-score": 44.38,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:9/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:9/LI:9/LAV:9/LAC:7/FD:7/RD:5/NC:5/PV:3",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -5145,7 +5245,7 @@
           "ruleIndex": 105,
           "level": "error",
           "message": {
-            "text": "TEMP-0841856-B18BAF in bash@5.2.37-2+b7: OWASP high, score 46.59/81. No fixed version yet. Vector SL:9/M:9/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:9/LI:9/LAV:9/LAC:7/FD:7/RD:5/NC:2/PV:7. Impact unknown: the CVE has no CVSS v3 vector, so the technical impacts were taken at their worst level."
+            "text": "TEMP-0841856-B18BAF in bash@5.2.37-2+b7: OWASP high, score 46.59/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:9/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:9/LI:9/LAV:9/LAC:7/FD:7/RD:5/NC:2/PV:7. Impact unknown: the CVE has no CVSS v3 vector, so the technical impacts were taken at their worst level."
           },
           "locations": [
             {
@@ -5169,6 +5269,7 @@
             "owasp-score": 46.59,
             "owasp-severity": "high",
             "owasp-vector": "SL:9/M:9/O:9/S:9/ED:9/EE:9/A:9/ID:8/LC:9/LI:9/LAV:9/LAC:7/FD:7/RD:5/NC:2/PV:7",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -5177,7 +5278,7 @@
           "ruleIndex": 17,
           "level": "warning",
           "message": {
-            "text": "CVE-2019-1010024 in libc-bin@2.41-12+deb13u1: OWASP medium, score 31.63/81. No fixed version yet. Vector SL:9/M:1/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:6/LI:1/LAV:1/LAC:9/FD:7/RD:5/NC:7/PV:3."
+            "text": "CVE-2019-1010024 in libc-bin@2.41-12+deb13u1: OWASP medium, score 31.63/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:1/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:6/LI:1/LAV:1/LAC:9/FD:7/RD:5/NC:7/PV:3."
           },
           "locations": [
             {
@@ -5201,6 +5302,7 @@
             "owasp-score": 31.63,
             "owasp-severity": "medium",
             "owasp-vector": "SL:9/M:1/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:6/LI:1/LAV:1/LAC:9/FD:7/RD:5/NC:7/PV:3",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -5209,7 +5311,7 @@
           "ruleIndex": 18,
           "level": "warning",
           "message": {
-            "text": "CVE-2019-1010024 in libc6@2.41-12+deb13u1: OWASP medium, score 31.63/81. No fixed version yet. Vector SL:9/M:1/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:6/LI:1/LAV:1/LAC:9/FD:7/RD:5/NC:7/PV:3."
+            "text": "CVE-2019-1010024 in libc6@2.41-12+deb13u1: OWASP medium, score 31.63/81, scanner severity LOW. No fixed version yet. Vector SL:9/M:1/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:6/LI:1/LAV:1/LAC:9/FD:7/RD:5/NC:7/PV:3."
           },
           "locations": [
             {
@@ -5233,6 +5335,7 @@
             "owasp-score": 31.63,
             "owasp-severity": "medium",
             "owasp-vector": "SL:9/M:1/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:6/LI:1/LAV:1/LAC:9/FD:7/RD:5/NC:7/PV:3",
+            "scanner-severity": "LOW",
             "vens-rated": true
           }
         },
@@ -5241,7 +5344,7 @@
           "ruleIndex": 81,
           "level": "warning",
           "message": {
-            "text": "CVE-2025-69420 in libssl3t64@3.5.4-1~deb13u1: OWASP medium, score 24.44/81. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:1/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:2/PV:3."
+            "text": "CVE-2025-69420 in libssl3t64@3.5.4-1~deb13u1: OWASP medium, score 24.44/81, scanner severity MEDIUM. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:1/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:2/PV:3."
           },
           "locations": [
             {
@@ -5266,6 +5369,7 @@
             "owasp-score": 24.44,
             "owasp-severity": "medium",
             "owasp-vector": "SL:9/M:1/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:2/PV:3",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         },
@@ -5274,7 +5378,7 @@
           "ruleIndex": 82,
           "level": "warning",
           "message": {
-            "text": "CVE-2025-69420 in openssl@3.5.4-1~deb13u1: OWASP medium, score 24.44/81. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:1/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:2/PV:3."
+            "text": "CVE-2025-69420 in openssl@3.5.4-1~deb13u1: OWASP medium, score 24.44/81, scanner severity MEDIUM. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:1/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:2/PV:3."
           },
           "locations": [
             {
@@ -5299,6 +5403,7 @@
             "owasp-score": 24.44,
             "owasp-severity": "medium",
             "owasp-vector": "SL:9/M:1/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:2/PV:3",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         },
@@ -5307,7 +5412,7 @@
           "ruleIndex": 83,
           "level": "warning",
           "message": {
-            "text": "CVE-2025-69420 in openssl-provider-legacy@3.5.4-1~deb13u1: OWASP medium, score 24.44/81. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:1/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:2/PV:3."
+            "text": "CVE-2025-69420 in openssl-provider-legacy@3.5.4-1~deb13u1: OWASP medium, score 24.44/81, scanner severity MEDIUM. Fixed in 3.5.4-1~deb13u2. Vector SL:9/M:1/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:2/PV:3."
           },
           "locations": [
             {
@@ -5332,6 +5437,7 @@
             "owasp-score": 24.44,
             "owasp-severity": "medium",
             "owasp-vector": "SL:9/M:1/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:2/LI:1/LAV:7/LAC:7/FD:7/RD:5/NC:2/PV:3",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         },
@@ -5340,7 +5446,7 @@
           "ruleIndex": 88,
           "level": "warning",
           "message": {
-            "text": "CVE-2025-8869 in pip@24.0: OWASP medium, score 31.63/81. Fixed in 25.3. Vector SL:9/M:1/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:2/LI:7/LAV:1/LAC:7/FD:7/RD:5/NC:7/PV:3."
+            "text": "CVE-2025-8869 in pip@24.0: OWASP medium, score 31.63/81, scanner severity MEDIUM. Fixed in 25.3. Vector SL:9/M:1/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:2/LI:7/LAV:1/LAC:7/FD:7/RD:5/NC:7/PV:3."
           },
           "locations": [
             {
@@ -5366,6 +5472,7 @@
             "owasp-severity": "medium",
             "owasp-vector": "SL:9/M:1/O:0/S:9/ED:9/EE:1/A:9/ID:8/LC:2/LI:7/LAV:1/LAC:7/FD:7/RD:5/NC:7/PV:3",
             "path": "usr/local/lib/python3.11/site-packages/pip-24.0.dist-info/METADATA",
+            "scanner-severity": "MEDIUM",
             "vens-rated": true
           }
         }

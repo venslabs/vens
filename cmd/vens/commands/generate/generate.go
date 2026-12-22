@@ -113,7 +113,7 @@ func Example() string {
   export OPENAI_MODEL=gpt-5.4-mini
 
   # Scan an image and generate a vulnerability report
-  trivy image nginx:1.25 --format=json --severity HIGH,CRITICAL > report.json
+  trivy image nginx:1.25 --format=json > report.json
 
   # The serialNumber of the CycloneDX SBOM paired with this scan
   # (jq -r .serialNumber sbom.cdx.json), or an ad-hoc one:
@@ -311,6 +311,8 @@ func action(cmd *cobra.Command, args []string) error {
 		newHandler = func(w io.Writer) outputhandler.OutputHandler {
 			return outputhandler.NewCycloneDxVexOutputHandler(w, sbomUUID, sbomVersion, vexUUID, specVersion)
 		}
+	case "sarif":
+		return fmt.Errorf("generate writes the VEX only: render it as SARIF with vens enrich --output-format sarif")
 	default:
 		return fmt.Errorf("unknown output format %q", outputFormat)
 	}
