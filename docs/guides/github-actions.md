@@ -12,7 +12,7 @@ Add this to your workflow after a container or dependency scan:
 
 - name: Prioritize with vens
   id: vens
-  uses: venslabs/vens-action@v0.2.0
+  uses: venslabs/vens-action@v0.3.0
   with:
     version: v0.7.0
     config-file: .vens/config.yaml
@@ -32,11 +32,11 @@ Add this to your workflow after a container or dependency scan:
       ${{ steps.vens.outputs.enriched-report }}
 ```
 
-For tighter supply-chain control, pin by commit SHA instead of the mutable tag: `uses: venslabs/vens-action@06d3eb97fb0c2040e95f3bea271d0aeb2fd00c76  # v0.2.0`. Dependabot and Renovate both track SHA-pinned actions.
+For tighter supply-chain control, pin by commit SHA instead of the mutable tag: `uses: venslabs/vens-action@ee4980fe4576f8bdd24ded531b51a8da37a527f6  # v0.3.0`. Dependabot and Renovate both track SHA-pinned actions.
 
 ## About vens-action
 
-The action wraps the [vens CLI](../reference/generate.md). It expects a Trivy or Grype JSON report, your `config.yaml`, and an LLM provider API key. It outputs a VEX file and severity counts you can use to fail the build.
+The action wraps the [vens CLI](../reference/generate.md). It expects a Trivy or Grype JSON report, your `config.yaml`, and an LLM provider API key. It outputs a VEX file and severity counts you can use to fail the build. It runs on Linux, macOS and Windows runners. With `fail-on-severity`, a CVE it cannot place, such as one with no OWASP rating, fails the job too (since v0.3.0).
 
 Key difference from running `vens generate` directly: the action handles binary installation (from a release tag or pre-installed path), extracts `sbom-serial-number` for BOM-Link anchoring, and exposes counts as workflow outputs for downstream steps.
 
@@ -51,7 +51,7 @@ Set `attest: "true"` to also emit a [CycloneDX attestation](https://cyclonedx.or
 For testing or cost savings, use the `mock` LLM provider — it returns fixed answers and costs nothing:
 
 ```yaml
-- uses: venslabs/vens-action@v0.2.0
+- uses: venslabs/vens-action@v0.3.0
   with:
     version: v0.7.0
     config-file: .vens/config.yaml
@@ -67,7 +67,7 @@ Good for gating builds on presence of a VEX file without calling external LLM se
 Pre-install the vens binary and pass `bin-path`:
 
 ```yaml
-- uses: venslabs/vens-action@v0.2.0
+- uses: venslabs/vens-action@v0.3.0
   with:
     bin-path: /opt/bin/vens
     config-file: .vens/config.yaml
