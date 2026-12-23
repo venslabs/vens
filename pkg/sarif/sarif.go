@@ -253,12 +253,12 @@ func newEntry(ruleID, uri, path string, v trivytypes.DetectedVulnerability, rati
 		if rt.provenance != "" {
 			props["owasp-impact-provenance"] = rt.provenance
 		}
-	} else {
-		props["scanner-severity"] = scannerSeverity(v)
-		if rt.scoreOnly {
-			props["owasp-score"] = roundScore(rt.score)
-		}
+	} else if rt.scoreOnly {
+		props["owasp-score"] = roundScore(rt.score)
 	}
+	// Kept on rated rows too: when this SARIF replaces the scanner's, it is
+	// the only place a reader sees that vens moved the severity.
+	props["scanner-severity"] = scannerSeverity(v)
 
 	// GitLab reads result.rank before any severity on the rule, so each
 	// result carries its own band rather than its rule's highest.
@@ -311,7 +311,7 @@ func message(v trivytypes.DetectedVulnerability, rt rating) string {
 	}
 	switch {
 	case rt.rated:
-		fmt.Fprintf(&sb, ": OWASP %s, score %s/81.", rt.band, scoreText(rt.score))
+		fmt.Fprintf(&sb, ": OWASP %s, score %s/81, scanner severity %s.", rt.band, scoreText(rt.score), sev)
 	case rt.scoreOnly:
 		fmt.Fprintf(&sb, ": OWASP score %s/81 but no band in the VEX, scanner severity %s.", scoreText(rt.score), sev)
 	default:

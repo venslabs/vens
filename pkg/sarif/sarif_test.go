@@ -184,9 +184,10 @@ func TestRender_RatedAndUnratedRows(t *testing.T) {
 	require.NotNil(t, rated.Rank)
 	assert.Equal(t, 0.0, *rated.Rank)
 	assert.Equal(t, true, rated.Properties["vens-rated"])
+	assert.Equal(t, "MEDIUM", rated.Properties["scanner-severity"])
 	assert.Equal(t, "ghcr.io/acme/api", rated.Locations[0].PhysicalLocation.ArtifactLocation.URI)
 	assert.Equal(t, 1, rated.Locations[0].PhysicalLocation.Region.StartLine)
-	assert.True(t, strings.HasPrefix(rated.Message.Text, "CVE-2024-0001 in openssl@3.0.13: OWASP info, score 21.5/81. Fixed in 3.0.14."), rated.Message.Text)
+	assert.True(t, strings.HasPrefix(rated.Message.Text, "CVE-2024-0001 in openssl@3.0.13: OWASP info, score 21.5/81, scanner severity MEDIUM. Fixed in 3.0.14."), rated.Message.Text)
 	assert.Contains(t, rated.Message.Text, "Impact unknown")
 
 	unrated := byRule["CVE-2024-0002/zlib"]

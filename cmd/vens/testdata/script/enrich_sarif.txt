@@ -7,7 +7,7 @@ grep '"version": "2.1.0"' vens.sarif
 grep '"name": "vens"' vens.sarif
 grep '"ruleId": "CVE-2024-1234/openssl"' vens.sarif
 grep '"security-severity": "8.0"' vens.sarif
-grep 'CVE-2024-1234 in openssl@3.0.13: OWASP high, score 45.5/81. Fixed in 3.0.14.' vens.sarif
+grep 'CVE-2024-1234 in openssl@3.0.13: OWASP high, score 45.5/81, scanner severity CRITICAL. Fixed in 3.0.14.' vens.sarif
 grep 'CVE-2024-5678 in zlib@1.3: not rated by vens, scanner severity LOW.' vens.sarif
 grep '"vens-vex": "urn:cdx:3e671687-395b-41f5-a30f-a58921a69b79/1"' vens.sarif
 
