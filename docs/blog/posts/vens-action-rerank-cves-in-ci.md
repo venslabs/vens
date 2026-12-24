@@ -86,9 +86,9 @@ jobs:
 
       - name: vens
         id: vens
-        uses: venslabs/vens-action@v0.2.0
+        uses: venslabs/vens-action@v0.3.0
         with:
-          version: v0.4.0
+          version: v0.7.0
           config-file: .vens/config.yaml
           input-report: report.json
           sbom-serial-number: ${{ vars.SBOM_SERIAL }}

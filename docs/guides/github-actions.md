@@ -36,11 +36,11 @@ For tighter supply-chain control, pin by commit SHA instead of the mutable tag: 
 
 ## About vens-action
 
-The action wraps the [vens CLI](../reference/generate.md). It expects a Trivy or Grype JSON report, your `config.yaml`, and an LLM provider API key. It outputs a VEX file and severity counts you can use to fail the build. It runs on Linux, macOS and Windows runners. With `fail-on-severity`, a CVE it cannot place, such as one with no OWASP rating, fails the job too (since v0.3.0).
+The action wraps the [vens CLI](../reference/generate.md). It expects a Trivy or Grype JSON report, your `config.yaml`, and an LLM provider API key. It outputs a VEX file and severity counts you can use to fail the build. It runs on Linux, macOS and Windows runners. With `fail-on-severity`, a CVE it cannot place, such as one with no OWASP rating, fails the job too, and a scan with no vulnerabilities passes (both since v0.3.0).
 
-Key difference from running `vens generate` directly: the action handles binary installation (from a release tag or pre-installed path), extracts `sbom-serial-number` for BOM-Link anchoring, and exposes counts as workflow outputs for downstream steps.
+Key difference from running `vens generate` directly: the action handles binary installation (from a release tag or pre-installed path) and exposes counts as workflow outputs for downstream steps.
 
-The `llm-api-key` is passed as an environment variable (never a CLI argument) and masked in workflow logs via `::add-mask::` before any step runs.
+The `llm-api-key` is passed as an environment variable (never a CLI argument) and masked in workflow logs via `::add-mask::` before `vens generate` runs.
 
 ## Attestation
 
@@ -105,10 +105,10 @@ The same gate in plain `run:` steps, on an x86-64 Linux runner with Trivy instal
 
 - name: Fail on high contextual risk
   run: |
-    HIGH_COUNT=$(jq '[.vulnerabilities[] | select(any(.ratings[]?; .method == "OWASP" and (.severity | IN("high", "critical"))))] | length' vex.json)
+    HIGH_COUNT=$(jq '[.vulnerabilities[]? | select(any(.ratings[]?; .method == "OWASP" and (.severity | IN("high", "critical"))))] | length' vex.json)
     if [ "$HIGH_COUNT" -gt 0 ]; then
       echo "::error::$HIGH_COUNT CVEs above contextual threshold"
-      jq '[.vulnerabilities[] | {id} + (.ratings[]? | select(.method == "OWASP" and (.severity | IN("high", "critical"))) | {score, severity})]' vex.json
+      jq '[.vulnerabilities[]? | {id} + (.ratings[]? | select(.method == "OWASP" and (.severity | IN("high", "critical"))) | {score, severity})]' vex.json
       exit 1
     fi
 
